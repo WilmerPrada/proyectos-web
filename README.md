@@ -22,3 +22,9 @@ Entra en la carpeta del proyecto y abre `index.html` en tu navegador. Navega ent
 - 🐍 [proyectos-python](https://github.com/WilmerPrada/proyectos-python) — proyectos web con Python (Flask y FastAPI)
 - 📅 [proyectos-web-diarios](https://github.com/WilmerPrada/proyectos-web-diarios) — histórico de proyectos diarios
 - 👤 [Perfil de GitHub](https://github.com/WilmerPrada)
+
+---
+
+## © Derechos de autor
+
+© 2026 Wilmer Prada. Todos los derechos reservados.
