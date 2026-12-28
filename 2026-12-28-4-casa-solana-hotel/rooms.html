@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rooms · Casa Solana</title>
+<meta name="description" content="Six fictional rooms and suites at Casa Solana with sea-view, garden and suite filters.">
+<meta name="keywords" content="boutique hotel, coastal hotel, HTML, CSS, JavaScript, Bootstrap 5, responsive design, Wilmer Prada">
+<meta name="author" content="Wilmer Prada">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌊</text></svg>">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main" data-en="Skip to content" data-es="Saltar al contenido">Skip to content</a>
+<header>
+<nav class="navbar navbar-expand-lg fixed-top solana-nav" aria-label="Main navigation">
+<div class="container">
+<a class="navbar-brand brand" href="index.html">🌊 Casa <span>Solana</span></a>
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+<div class="collapse navbar-collapse" id="navMenu">
+<ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+<li class="nav-item"><a class="nav-link" href="index.html" data-en="Home" data-es="Inicio">Home</a></li>
+<li class="nav-item"><a class="nav-link active" href="rooms.html" aria-current="page" data-en="Rooms" data-es="Habitaciones">Rooms</a></li>
+<li class="nav-item"><a class="nav-link" href="experiences.html" data-en="Experiences" data-es="Experiencias">Experiences</a></li>
+<li class="nav-item"><a class="nav-link" href="dining.html" data-en="Dining" data-es="Gastronomía">Dining</a></li>
+<li class="nav-item"><a class="nav-link" href="booking.html" data-en="Book" data-es="Reservar">Book</a></li>
+<li class="nav-item"><a class="nav-link" href="contact.html" data-en="Contact" data-es="Contacto">Contact</a></li>
+<li class="nav-item ms-lg-3"><button id="langToggle" type="button" class="btn-lang" aria-label="Traducir al español">ES</button></li>
+</ul>
+</div>
+</div>
+</nav>
+</header>
+<main id="main">
+
+<section class="page-hero"><div class="container">
+<p class="eyebrow" data-en="Rooms & suites" data-es="Habitaciones y suites">Rooms &amp; suites</p>
+<h1 data-en="Six ways to wake up by the sea" data-es="Seis formas de despertar junto al mar">Six ways to wake up by the sea</h1>
+<p class="lead" data-en="Filter by view or by how many of you are travelling. Prices include breakfast and bicycles." data-es="Filtra por vistas o por cuántos viajáis. Los precios incluyen desayuno y bicicletas.">Filter by view or by how many of you are travelling. Prices include breakfast and bicycles.</p>
+</div></section>
+<section class="section container">
+<div class="d-flex flex-wrap gap-2 justify-content-center mb-4" role="group" aria-label="Room filters">
+<button type="button" class="btn btn-filter active" data-filter="all" data-en="All rooms" data-es="Todas">All rooms</button>
+<button type="button" class="btn btn-filter" data-filter="sea" data-en="Sea view" data-es="Vista al mar">Sea view</button>
+<button type="button" class="btn btn-filter" data-filter="garden" data-en="Garden" data-es="Jardín">Garden</button>
+<button type="button" class="btn btn-filter" data-filter="suite" data-en="Suites" data-es="Suites">Suites</button>
+</div>
+<p class="text-center text-muted" id="roomCount" aria-live="polite"></p>
+<div class="row g-4"><div class="col-md-6 col-lg-4 room-item" data-category="sea" data-guests="2">
+<article class="card room-card h-100">
+<div class="room-art art-sea" aria-hidden="true"><span>🌅</span></div>
+<div class="card-body d-flex flex-column">
+<h3 class="h5 card-title" data-en="Sunrise Sea Room" data-es="Habitación Amanecer al Mar">Sunrise Sea Room</h3>
+<p class="card-text flex-grow-1" data-en="Wake up facing the water, with a private balcony and a reading corner by the window." data-es="Despierta frente al agua, con balcón privado y un rincón de lectura junto a la ventana.">Wake up facing the water, with a private balcony and a reading corner by the window.</p>
+<p class="room-meta">👥 <span data-en="2 guests" data-es="2 huéspedes">2 guests</span> · 📐 28 m²</p>
+<p class="room-price">€145 <span data-en="/ night" data-es="/ noche">/ night</span></p>
+<a class="btn btn-solana" href="booking.html" data-en="Book this room" data-es="Reservar esta habitación">Book this room</a>
+</div></article></div><div class="col-md-6 col-lg-4 room-item" data-category="garden" data-guests="2">
+<article class="card room-card h-100">
+<div class="room-art art-garden" aria-hidden="true"><span>🌿</span></div>
+<div class="card-body d-flex flex-column">
+<h3 class="h5 card-title" data-en="Olive Garden Room" data-es="Habitación Jardín de Olivos">Olive Garden Room</h3>
+<p class="card-text flex-grow-1" data-en="Ground-floor calm opening onto the olive courtyard, hammock included." data-es="Calma en planta baja abierta al patio de olivos, hamaca incluida.">Ground-floor calm opening onto the olive courtyard, hammock included.</p>
+<p class="room-meta">👥 <span data-en="2 guests" data-es="2 huéspedes">2 guests</span> · 📐 26 m²</p>
+<p class="room-price">€120 <span data-en="/ night" data-es="/ noche">/ night</span></p>
+<a class="btn btn-solana" href="booking.html" data-en="Book this room" data-es="Reservar esta habitación">Book this room</a>
+</div></article></div><div class="col-md-6 col-lg-4 room-item" data-category="suite" data-guests="3">
+<article class="card room-card h-100">
+<div class="room-art art-suite" aria-hidden="true"><span>🛁</span></div>
+<div class="card-body d-flex flex-column">
+<h3 class="h5 card-title" data-en="Solana Suite" data-es="Suite Solana">Solana Suite</h3>
+<p class="card-text flex-grow-1" data-en="Separate lounge, soaking tub with sea view and a terrace for slow evenings." data-es="Salón independiente, bañera con vistas al mar y terraza para tardes sin prisa.">Separate lounge, soaking tub with sea view and a terrace for slow evenings.</p>
+<p class="room-meta">👥 <span data-en="3 guests" data-es="3 huéspedes">3 guests</span> · 📐 52 m²</p>
+<p class="room-price">€260 <span data-en="/ night" data-es="/ noche">/ night</span></p>
+<a class="btn btn-solana" href="booking.html" data-en="Book this room" data-es="Reservar esta habitación">Book this room</a>
+</div></article></div><div class="col-md-6 col-lg-4 room-item" data-category="sea" data-guests="2">
+<article class="card room-card h-100">
+<div class="room-art art-sea" aria-hidden="true"><span>⛵</span></div>
+<div class="card-body d-flex flex-column">
+<h3 class="h5 card-title" data-en="Harbour View Room" data-es="Habitación Vista al Puerto">Harbour View Room</h3>
+<p class="card-text flex-grow-1" data-en="Watch the fishing boats come and go from a wide picture window." data-es="Mira entrar y salir los barcos pesqueros desde un gran ventanal.">Watch the fishing boats come and go from a wide picture window.</p>
+<p class="room-meta">👥 <span data-en="2 guests" data-es="2 huéspedes">2 guests</span> · 📐 30 m²</p>
+<p class="room-price">€160 <span data-en="/ night" data-es="/ noche">/ night</span></p>
+<a class="btn btn-solana" href="booking.html" data-en="Book this room" data-es="Reservar esta habitación">Book this room</a>
+</div></article></div><div class="col-md-6 col-lg-4 room-item" data-category="garden" data-guests="2">
+<article class="card room-card h-100">
+<div class="room-art art-garden" aria-hidden="true"><span>🌺</span></div>
+<div class="card-body d-flex flex-column">
+<h3 class="h5 card-title" data-en="Bougainvillea Room" data-es="Habitación Buganvilla">Bougainvillea Room</h3>
+<p class="card-text flex-grow-1" data-en="Colour, shade and the scent of flowers right outside your door." data-es="Color, sombra y aroma de flores justo fuera de tu puerta.">Colour, shade and the scent of flowers right outside your door.</p>
+<p class="room-meta">👥 <span data-en="2 guests" data-es="2 huéspedes">2 guests</span> · 📐 24 m²</p>
+<p class="room-price">€110 <span data-en="/ night" data-es="/ noche">/ night</span></p>
+<a class="btn btn-solana" href="booking.html" data-en="Book this room" data-es="Reservar esta habitación">Book this room</a>
+</div></article></div><div class="col-md-6 col-lg-4 room-item" data-category="suite" data-guests="4">
+<article class="card room-card h-100">
+<div class="room-art art-suite" aria-hidden="true"><span>🏖️</span></div>
+<div class="card-body d-flex flex-column">
+<h3 class="h5 card-title" data-en="Family Dune Suite" data-es="Suite Familiar Duna">Family Dune Suite</h3>
+<p class="card-text flex-grow-1" data-en="Two connected spaces, a kids' nook and direct access to the garden." data-es="Dos espacios conectados, rincón infantil y acceso directo al jardín.">Two connected spaces, a kids' nook and direct access to the garden.</p>
+<p class="room-meta">👥 <span data-en="4 guests" data-es="4 huéspedes">4 guests</span> · 📐 64 m²</p>
+<p class="room-price">€295 <span data-en="/ night" data-es="/ noche">/ night</span></p>
+<a class="btn btn-solana" href="booking.html" data-en="Book this room" data-es="Reservar esta habitación">Book this room</a>
+</div></article></div></div>
+<div class="alert alert-solana mt-5" role="note">
+<strong data-en="Every stay includes:" data-es="Toda estancia incluye:">Every stay includes:</strong>
+<span data-en="breakfast until 11:00, bicycles, beach towels, fast Wi-Fi and late check-out on Sundays." data-es="desayuno hasta las 11:00, bicicletas, toallas de playa, wifi rápido y salida tardía los domingos.">breakfast until 11:00, bicycles, beach towels, fast Wi-Fi and late check-out on Sundays.</span>
+</div>
+</section>
+
+</main>
+<footer class="solana-footer">
+<div class="container">
+<div class="row g-4">
+<div class="col-md-4"><p class="brand mb-2">🌊 Casa <span>Solana</span></p>
+<p class="footer-muted" data-en="A fictional boutique hotel by the sea, created as a web-design practice project." data-es="Un hotel boutique ficticio junto al mar, creado como proyecto de práctica de diseño web.">A fictional boutique hotel by the sea, created as a web-design practice project.</p></div>
+<div class="col-md-4"><h3 class="h6 text-uppercase" data-en="Explore" data-es="Explora">Explore</h3>
+<ul class="list-unstyled footer-links">
+<li><a href="rooms.html" data-en="Rooms & suites" data-es="Habitaciones y suites">Rooms &amp; suites</a></li>
+<li><a href="experiences.html" data-en="Experiences" data-es="Experiencias">Experiences</a></li>
+<li><a href="dining.html" data-en="Dining" data-es="Gastronomía">Dining</a></li>
+<li><a href="booking.html" data-en="Book your stay" data-es="Reserva tu estancia">Book your stay</a></li>
+</ul></div>
+<div class="col-md-4"><h3 class="h6 text-uppercase" data-en="Good to know" data-es="Bueno saberlo">Good to know</h3>
+<ul class="list-unstyled footer-muted">
+<li data-en="Check-in from 3:00 pm" data-es="Entrada desde las 15:00">Check-in from 3:00 pm</li>
+<li data-en="Breakfast until 11:00 am" data-es="Desayuno hasta las 11:00">Breakfast until 11:00 am</li>
+<li data-en="Free cancellation up to 48 h before" data-es="Cancelación gratuita hasta 48 h antes">Free cancellation up to 48 h before</li>
+</ul></div>
+</div>
+<hr>
+<p class="text-center mb-0">© 2026 Wilmer Prada. All rights reserved.</p>
+</div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

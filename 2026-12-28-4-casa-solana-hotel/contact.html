@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact · Casa Solana</title>
+<meta name="description" content="Contact the fictional Casa Solana front desk with a validated demo form.">
+<meta name="keywords" content="boutique hotel, coastal hotel, HTML, CSS, JavaScript, Bootstrap 5, responsive design, Wilmer Prada">
+<meta name="author" content="Wilmer Prada">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌊</text></svg>">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main" data-en="Skip to content" data-es="Saltar al contenido">Skip to content</a>
+<header>
+<nav class="navbar navbar-expand-lg fixed-top solana-nav" aria-label="Main navigation">
+<div class="container">
+<a class="navbar-brand brand" href="index.html">🌊 Casa <span>Solana</span></a>
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+<div class="collapse navbar-collapse" id="navMenu">
+<ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+<li class="nav-item"><a class="nav-link" href="index.html" data-en="Home" data-es="Inicio">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="rooms.html" data-en="Rooms" data-es="Habitaciones">Rooms</a></li>
+<li class="nav-item"><a class="nav-link" href="experiences.html" data-en="Experiences" data-es="Experiencias">Experiences</a></li>
+<li class="nav-item"><a class="nav-link" href="dining.html" data-en="Dining" data-es="Gastronomía">Dining</a></li>
+<li class="nav-item"><a class="nav-link" href="booking.html" data-en="Book" data-es="Reservar">Book</a></li>
+<li class="nav-item"><a class="nav-link active" href="contact.html" aria-current="page" data-en="Contact" data-es="Contacto">Contact</a></li>
+<li class="nav-item ms-lg-3"><button id="langToggle" type="button" class="btn-lang" aria-label="Traducir al español">ES</button></li>
+</ul>
+</div>
+</div>
+</nav>
+</header>
+<main id="main">
+
+<section class="page-hero"><div class="container">
+<p class="eyebrow" data-en="Contact" data-es="Contacto">Contact</p>
+<h1 data-en="Write to the front desk" data-es="Escribe a recepción">Write to the front desk</h1>
+<p class="lead" data-en="A demo form with client-side validation — messages stay in your browser." data-es="Un formulario de demostración con validación en el cliente: los mensajes se quedan en tu navegador.">A demo form with client-side validation — messages stay in your browser.</p>
+</div></section>
+<section class="section container"><div class="row g-5">
+<div class="col-lg-7">
+<form id="contactForm" novalidate>
+<div class="row g-3">
+<div class="col-md-6"><label class="form-label" for="cName" data-en="Name" data-es="Nombre">Name</label>
+<input class="form-control" id="cName" required autocomplete="name"></div>
+<div class="col-md-6"><label class="form-label" for="cTopic" data-en="Topic" data-es="Tema">Topic</label>
+<select class="form-select" id="cTopic">
+<option data-en="Booking question" data-es="Pregunta sobre reserva">Booking question</option>
+<option data-en="Special occasion" data-es="Ocasión especial">Special occasion</option>
+<option data-en="Group stay" data-es="Estancia en grupo">Group stay</option>
+<option data-en="Something else" data-es="Otra cosa">Something else</option>
+</select></div>
+<div class="col-12"><label class="form-label" for="cMsg" data-en="Message" data-es="Mensaje">Message</label>
+<textarea class="form-control" id="cMsg" rows="5" required data-en-ph="How can we help?" data-es-ph="¿En qué podemos ayudarte?" placeholder="How can we help?"></textarea></div>
+</div>
+<p class="text-danger mt-3" id="contactError" role="alert"></p>
+<button class="btn btn-solana btn-lg" type="submit" data-en="Send message" data-es="Enviar mensaje">Send message</button>
+</form>
+<div class="alert alert-success mt-4 d-none" id="contactSuccess" role="status"></div>
+</div>
+<div class="col-lg-5">
+<div class="summary-card">
+<h2 class="h5" data-en="Finding us (fictionally)" data-es="Cómo encontrarnos (ficticiamente)">Finding us (fictionally)</h2>
+<ul class="list-unstyled mb-0">
+<li>📍 <span data-en="12 Olive Lane, Solana Bay — an invented address" data-es="Calle Olivo 12, Bahía Solana — una dirección inventada">12 Olive Lane, Solana Bay — an invented address</span></li>
+<li>🚌 <span data-en="Bus 4 from the harbour, stop “Olivos”" data-es="Autobús 4 desde el puerto, parada «Olivos»">Bus 4 from the harbour, stop “Olivos”</span></li>
+<li>🕘 <span data-en="Front desk 7:00–23:00, every day" data-es="Recepción 7:00–23:00, todos los días">Front desk 7:00–23:00, every day</span></li>
+</ul></div>
+<div class="mini-card mt-4">💡<p class="mb-0" data-en="Planning a celebration? Tell us in the form and we will sketch a courtyard evening for you." data-es="¿Planeas una celebración? Cuéntanoslo en el formulario y diseñaremos una velada en el patio para ti.">Planning a celebration? Tell us in the form and we will sketch a courtyard evening for you.</p></div>
+</div>
+</div></section>
+
+</main>
+<footer class="solana-footer">
+<div class="container">
+<div class="row g-4">
+<div class="col-md-4"><p class="brand mb-2">🌊 Casa <span>Solana</span></p>
+<p class="footer-muted" data-en="A fictional boutique hotel by the sea, created as a web-design practice project." data-es="Un hotel boutique ficticio junto al mar, creado como proyecto de práctica de diseño web.">A fictional boutique hotel by the sea, created as a web-design practice project.</p></div>
+<div class="col-md-4"><h3 class="h6 text-uppercase" data-en="Explore" data-es="Explora">Explore</h3>
+<ul class="list-unstyled footer-links">
+<li><a href="rooms.html" data-en="Rooms & suites" data-es="Habitaciones y suites">Rooms &amp; suites</a></li>
+<li><a href="experiences.html" data-en="Experiences" data-es="Experiencias">Experiences</a></li>
+<li><a href="dining.html" data-en="Dining" data-es="Gastronomía">Dining</a></li>
+<li><a href="booking.html" data-en="Book your stay" data-es="Reserva tu estancia">Book your stay</a></li>
+</ul></div>
+<div class="col-md-4"><h3 class="h6 text-uppercase" data-en="Good to know" data-es="Bueno saberlo">Good to know</h3>
+<ul class="list-unstyled footer-muted">
+<li data-en="Check-in from 3:00 pm" data-es="Entrada desde las 15:00">Check-in from 3:00 pm</li>
+<li data-en="Breakfast until 11:00 am" data-es="Desayuno hasta las 11:00">Breakfast until 11:00 am</li>
+<li data-en="Free cancellation up to 48 h before" data-es="Cancelación gratuita hasta 48 h antes">Free cancellation up to 48 h before</li>
+</ul></div>
+</div>
+<hr>
+<p class="text-center mb-0">© 2026 Wilmer Prada. All rights reserved.</p>
+</div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
