@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Waveform Podcast Studio — Demo en vivo</title>
+<meta name="description" content="Waveform Podcast Studio: historias que se escuchan, ideas que resuenan. Demo HTML, CSS y JavaScript.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0b0b14;--ink-2:#12121f;--paper:#f6f4ef;--violet:#7c5cff;--coral:#ff5c7a;--amber:#ffb347;--teal:#2dd4bf;--muted:#a7a5b8;--line:rgba(255,255,255,.12)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ink);color:var(--paper);font-family:'Space Grotesk',system-ui,sans-serif;font-size:clamp(1rem,.95rem + .3vw,1.125rem);line-height:1.6;overflow-x:hidden}
+a{color:inherit;text-decoration:none}.display{font-family:Anton,sans-serif;text-transform:uppercase;letter-spacing:.01em;line-height:.95}
+.grad-text{background:linear-gradient(92deg,var(--violet),var(--coral) 55%,var(--amber));-webkit-background-clip:text;background-clip:text;color:transparent}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.nav{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);background:rgba(11,11,20,.78);border-bottom:1px solid var(--line)}
+.nav-in{display:flex;align-items:center;gap:1.5rem;padding:.9rem 0;flex-wrap:wrap}.brand{font-size:1.6rem}.brand span{color:var(--coral)}
+.nav nav{display:flex;gap:1.2rem;flex-wrap:wrap;margin-left:auto}.nav nav a{color:var(--muted);font-weight:500}.nav nav a:hover{color:#fff}
+.lang{border:1px solid var(--line);background:transparent;color:#fff;border-radius:999px;padding:.35rem .9rem;cursor:pointer;font:inherit;font-weight:700}
+.hero{position:relative;padding:clamp(3.5rem,9vw,7rem) 0 clamp(2.5rem,6vw,4.5rem);overflow:hidden}
+.orb{position:absolute;border-radius:50%;filter:blur(70px);opacity:.55;pointer-events:none;animation:drift 14s ease-in-out infinite alternate}
+.orb-a{width:420px;height:420px;background:var(--violet);top:-140px;right:-80px}.orb-b{width:340px;height:340px;background:var(--coral);bottom:-160px;left:-100px;animation-delay:-6s}
+@keyframes drift{to{transform:translate(-40px,50px) scale(1.12)}}
+.kicker{display:inline-flex;gap:.5rem;align-items:center;border:1px solid var(--line);border-radius:999px;padding:.35rem 1rem;color:var(--amber);font-weight:700;text-transform:uppercase;letter-spacing:.14em;font-size:.8rem}
+.mega{font-size:clamp(3rem,11vw,8.5rem);margin:1.2rem 0}.lead{color:var(--muted);max-width:640px;font-size:clamp(1.05rem,1rem + .6vw,1.35rem)}
+.btn{display:inline-block;border-radius:999px;padding:.85rem 1.8rem;font-weight:700;border:1px solid var(--line);cursor:pointer;font:inherit;transition:transform .25s}
+.btn:hover{transform:translateY(-3px)}.btn-grad{background:linear-gradient(92deg,var(--violet),var(--coral));color:#fff;border:0}
+.wave{display:flex;align-items:center;gap:4px;height:64px;margin:2.5rem 0 0}.wave i{flex:1;background:linear-gradient(180deg,var(--teal),var(--violet));border-radius:4px;animation:pulse 1.6s ease-in-out infinite}
+@keyframes pulse{0%,100%{transform:scaleY(.45)}50%{transform:scaleY(1)}}
+.marquee{border-block:1px solid var(--line);overflow:hidden;padding:.7rem 0;background:var(--ink-2)}
+.marquee div{display:flex;gap:2.5rem;width:max-content;animation:scroll 26s linear infinite;font-family:Anton;text-transform:uppercase;font-size:1.25rem;color:var(--muted);white-space:nowrap}
+@keyframes scroll{to{transform:translateX(-50%)}}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem;padding:2.5rem 0}
+.stat{border:1px solid var(--line);border-radius:20px;padding:1.4rem;background:rgba(255,255,255,.03)}.stat b{font-family:Anton;font-size:clamp(2rem,5vw,3rem);display:block}
+section{padding:clamp(2.5rem,6vw,4.5rem) 0}.sec-title{font-size:clamp(2.2rem,6vw,4rem);margin:0 0 1.5rem}
+.tools{display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:1.8rem}.tools input,.tools select,.field input,.field textarea{flex:1;min-width:min(260px,100%);background:var(--ink-2);border:1px solid var(--line);border-radius:14px;color:#fff;padding:.85rem 1.1rem;font:inherit}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:1.4rem}
+.card{border:1px solid var(--line);border-radius:24px;overflow:hidden;background:rgba(255,255,255,.03);transition:transform .3s,border-color .3s}.card:hover{transform:translateY(-6px);border-color:rgba(255,255,255,.35)}
+.art{height:190px;position:relative;display:flex;align-items:flex-end;padding:1.2rem}.art .num{font-family:Anton;font-size:4.5rem;line-height:1;color:rgba(255,255,255,.92)}
+.art .cat{position:absolute;top:1rem;left:1.2rem;background:rgba(0,0,0,.35);padding:.25rem .8rem;border-radius:999px;font-size:.8rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em}
+.g-violet{background:linear-gradient(135deg,#7c5cff,#3b2a8f)}.g-coral{background:linear-gradient(135deg,#ff5c7a,#b91c4a)}.g-teal{background:linear-gradient(135deg,#2dd4bf,#0f766e)}.g-blue{background:linear-gradient(135deg,#38bdf8,#1d4ed8)}.g-amber{background:linear-gradient(135deg,#ffb347,#ea580c)}.g-green{background:linear-gradient(135deg,#4ade80,#15803d)}
+.card-body{padding:1.4rem}.card-body h3{margin:.2rem 0 .6rem;font-size:1.35rem;line-height:1.25}.meta{color:var(--muted);font-size:.92rem}.card-body p{color:var(--muted)}
+.play{margin-top:1rem}.notes{display:none;margin-top:1rem;color:var(--muted)}.notes.open{display:block}
+.host{text-align:left}.avatar{width:92px;height:92px;border-radius:50%;display:grid;place-items:center;font-family:Anton;font-size:2rem;margin:1.4rem 1.4rem 0}
+.player{position:sticky;bottom:1rem;z-index:40;background:rgba(18,18,31,.92);backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:20px;padding:1rem 1.3rem;display:none;gap:1rem;align-items:center;flex-wrap:wrap}
+.player.on{display:flex}.bar{flex:1;min-width:180px;height:8px;background:rgba(255,255,255,.15);border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--violet),var(--coral))}
+.form{display:grid;gap:1rem;max-width:680px}.field{display:grid;gap:.4rem}.msg{padding:1rem 1.2rem;border-radius:14px;display:none}.msg.ok{display:block;background:rgba(45,212,191,.15);border:1px solid var(--teal)}.msg.err{display:block;background:rgba(255,92,122,.15);border:1px solid var(--coral)}
+footer{border-top:1px solid var(--line);padding:2.5rem 0;color:var(--muted)}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s}.reveal.visible{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header class="nav"><div class="wrap nav-in">
+<a class="brand display" href="#inicio">Waveform<span>.</span></a>
+<nav>
+<a href="#inicio" data-i="home">Inicio</a><a href="#episodios" data-i="episodes">Episodios</a><a href="#presentadores" data-i="hosts">Presentadores</a><a href="#nosotros" data-i="about">Nosotros</a><a href="#contacto" data-i="contact">Contacto</a>
+</nav>
+<button class="lang" id="langBtn" type="button">EN</button>
+</div></header>
+<main id="inicio">
+<section class="hero"><div class="orb orb-a"></div><div class="orb orb-b"></div><div class="wrap">
+<span class="kicker" data-i="kicker">🎙️ Nuevo episodio cada martes</span>
+<h1 class="mega display"><span data-i="hero1">Sube el volumen</span><br><span class="grad-text" data-i="hero2">de tus ideas</span></h1>
+<p class="lead" data-i="lead">Conversaciones con creadores, científicos y emprendedores sobre tecnología, cultura y el futuro que estamos construyendo.</p>
+<p><a class="btn btn-grad" href="#episodios" data-i="listen">▶ Escuchar ahora</a> <a class="btn" href="#episodios" data-i="browse">Ver episodios</a></p>
+<div class="wave" id="wave" aria-hidden="true"></div>
+<div class="stats" id="stats"></div>
+</div></section>
+<div class="marquee" aria-hidden="true"><div id="ticker"></div></div>
+<section id="episodios"><div class="wrap">
+<h2 class="sec-title display" data-i="latest">Últimos <span class="grad-text">episodios</span></h2>
+<div class="tools"><input id="q" type="search" placeholder="Buscar episodios..." aria-label="Buscar episodios">
+<select id="cat" aria-label="Categoría"><option value="">Todas las categorías</option></select></div>
+<div class="grid" id="episodeGrid"></div>
+<p id="empty" hidden data-i="empty">No encontramos episodios con ese criterio.</p>
+<div class="player" id="player"><button class="btn btn-grad" id="togglePlay" type="button">⏸</button><strong id="nowPlaying"></strong><div class="bar"><i id="progress"></i></div><span id="time">0:00</span></div>
+</div></section>
+<section id="presentadores"><div class="wrap">
+<h2 class="sec-title display" data-i="hostsTitle">Las voces detrás del micrófono</h2>
+<div class="grid" id="hostGrid"></div>
+</div></section>
+<section id="nosotros"><div class="wrap reveal">
+<h2 class="sec-title display" data-i="aboutTitle">Un estudio hecho para <span class="grad-text">escuchar</span></h2>
+<p class="lead" data-i="aboutText">Waveform nació para contar historias que se escuchan e ideas que resuenan: producción cuidada, invitados extraordinarios y episodios en español e inglés, cada martes.</p>
+</div></section>
+<section id="contacto"><div class="wrap">
+<h2 class="sec-title display" data-i="contactTitle">Cuéntanos tu historia</h2>
+<form class="form" id="contactForm" novalidate>
+<div class="msg" id="formMsg" role="status"></div>
+<label class="field"><span data-i="name">Nombre</span><input name="name" required></label>
+<label class="field"><span data-i="email">Correo electrónico</span><input name="email" type="email" required></label>
+<label class="field"><span data-i="topic">Tema</span><input name="topic"></label>
+<label class="field"><span data-i="message">Mensaje</span><textarea name="message" rows="5" required></textarea></label>
+<button class="btn btn-grad" type="submit" data-i="send">Enviar mensaje</button>
+</form></div></section>
+</main>
+<footer><div class="wrap">© 2026 Waveform Podcast Studio — <span data-i="rights">Todos los derechos reservados.</span> · <span data-i="tagline">Historias que se escuchan. Ideas que resuenan.</span></div></footer>
+<script>
+const T={es:{home:'Inicio',episodes:'Episodios',hosts:'Presentadores',about:'Nosotros',contact:'Contacto',kicker:'🎙️ Nuevo episodio cada martes',hero1:'Sube el volumen',hero2:'de tus ideas',lead:'Conversaciones con creadores, científicos y emprendedores sobre tecnología, cultura y el futuro que estamos construyendo.',listen:'▶ Escuchar ahora',browse:'Ver episodios',latest:'Últimos <span class="grad-text">episodios</span>',empty:'No encontramos episodios con ese criterio.',hostsTitle:'Las voces detrás del micrófono',aboutTitle:'Un estudio hecho para <span class="grad-text">escuchar</span>',aboutText:'Waveform nació para contar historias que se escuchan e ideas que resuenan: producción cuidada, invitados extraordinarios y episodios en español e inglés, cada martes.',contactTitle:'Cuéntanos tu historia',name:'Nombre',email:'Correo electrónico',topic:'Tema',message:'Mensaje',send:'Enviar mensaje',rights:'Todos los derechos reservados.',tagline:'Historias que se escuchan. Ideas que resuenan.',search:'Buscar episodios...',all:'Todas las categorías',play:'▶ Reproducir',notes:'Notas del episodio',guest:'Invitado',stats:[['120+','episodios'],['48','invitados'],['2','idiomas'],['1M+','escuchas']],ok:'¡Gracias! Tu mensaje fue recibido. Te responderemos muy pronto.',err:'Revisa el formulario: completa todos los campos con un correo válido.'},
+en:{home:'Home',episodes:'Episodes',hosts:'Hosts',about:'About',contact:'Contact',kicker:'🎙️ A new episode every Tuesday',hero1:'Turn up the volume',hero2:'on your ideas',lead:'Conversations with creators, scientists and founders about technology, culture and the future we are building.',listen:'▶ Listen now',browse:'Browse episodes',latest:'Latest <span class="grad-text">episodes</span>',empty:'No episodes matched your search.',hostsTitle:'The voices behind the microphone',aboutTitle:'A studio built for <span class="grad-text">listening</span>',aboutText:'Waveform was born to tell stories you can hear and ideas that resonate: careful production, extraordinary guests and episodes in Spanish and English, every Tuesday.',contactTitle:'Tell us your story',name:'Name',email:'Email',topic:'Topic',message:'Message',send:'Send message',rights:'All rights reserved.',tagline:'Stories you can hear. Ideas that resonate.',search:'Search episodes...',all:'All categories',play:'▶ Play',notes:'Show notes',guest:'Guest',stats:[['120+','episodes'],['48','guests'],['2','languages'],['1M+','plays']],ok:'Thank you! Your message was received. We will reply very soon.',err:'Please check the form: complete every field with a valid email.'}};
+const EP=[
+{n:128,d:42,date:'2026-12-29',cat:'Technology',g:'violet',guest:'Dr. Elena Marín',t:{es:'La IA que aprende a escuchar',en:'The AI That Learns to Listen'},s:{es:'Cómo los modelos de audio entienden tono, emoción y contexto, y qué significa para los creadores.',en:'How audio models understand tone, emotion and context, and what it means for creators.'},notes:{es:['Del reconocimiento de voz a la comprensión emocional.','Privacidad y consentimiento en datos de audio.','Herramientas abiertas para podcasters.'],en:['From speech recognition to emotional understanding.','Privacy and consent in audio data.','Open tools for podcasters.']}},
+{n:127,d:37,date:'2026-12-22',cat:'Culture',g:'coral',guest:'Marco Vidal',t:{es:'Ciudades que cantan',en:'Cities That Sing'},s:{es:'Un paseo sonoro por Madrid, Ciudad de México y Buenos Aires a través de sus músicos callejeros.',en:'A sonic walk through Madrid, Mexico City and Buenos Aires through their street musicians.'},notes:{es:['Grabar en exteriores sin perder intimidad.','El mapa sonoro de una ciudad.'],en:['Recording outdoors without losing intimacy.','The sound map of a city.']}},
+{n:126,d:51,date:'2026-12-15',cat:'Business',g:'teal',guest:'Sofía León',t:{es:'Fundadores a medianoche',en:'Founders at Midnight'},s:{es:'Decisiones difíciles, fracasos útiles y la disciplina silenciosa de construir una empresa.',en:'Hard decisions, useful failures and the quiet discipline of building a company.'},notes:{es:['Cuándo pivotar y cuándo resistir.','Contratar a las primeras diez personas.'],en:['When to pivot and when to hold on.','Hiring the first ten people.']}},
+{n:125,d:44,date:'2026-12-08',cat:'Science',g:'blue',guest:'Dr. Tomás Rey',t:{es:'Un micrófono en el océano profundo',en:'A Microphone in the Deep Ocean'},s:{es:'Ballenas, volcanes submarinos y los sonidos que revelan la salud del planeta.',en:'Whales, underwater volcanoes and the sounds that reveal the health of the planet.'},notes:{es:['Hidrófonos a 4.000 metros.','Lo que canta una ballena azul.'],en:['Hydrophones at 4,000 metres.','What a blue whale sings.']}},
+{n:124,d:33,date:'2026-12-01',cat:'Design',g:'amber',guest:'Lucía Ferrer',t:{es:'Diseñar con sonido',en:'Designing with Sound'},s:{es:'Por qué las mejores interfaces también se escuchan: microsonidos, ritmo y memoria.',en:'Why the best interfaces are also heard: micro-sounds, rhythm and memory.'},notes:{es:['La identidad sonora de una marca.','Silencio como elemento de diseño.'],en:["A brand's sonic identity.",'Silence as a design element.']}},
+{n:123,d:47,date:'2026-11-24',cat:'Technology',g:'green',guest:'Wilmer Prada',t:{es:'Python en producción, sin miedo',en:'Python in Production, Without Fear'},s:{es:'Flask, pruebas, despliegues y las lecciones de mantener servicios reales con Python.',en:'Flask, testing, deployments and lessons from running real services with Python.'},notes:{es:['Arquitectura sencilla que escala.','Automatizar lo aburrido.'],en:['Simple architecture that scales.','Automate the boring parts.']}}];
+const HOSTS=[{name:'Valeria Ríos',ini:'VR',g:'violet',role:{es:'Presentadora y productora',en:'Host and producer'},bio:{es:'Periodista de audio con diez años contando historias en dos idiomas.',en:'Audio journalist with ten years of storytelling in two languages.'}},{name:'Diego Fuentes',ini:'DF',g:'coral',role:{es:'Copresentador',en:'Co-host'},bio:{es:'Ingeniero y músico; convierte temas complejos en conversaciones claras.',en:'Engineer and musician who turns complex topics into clear conversations.'}},{name:'Amara Chen',ini:'AC',g:'teal',role:{es:'Editora de sonido',en:'Sound editor'},bio:{es:'Diseña el paisaje sonoro de cada episodio, del silencio al crescendo.',en:"Designs each episode's soundscape, from silence to crescendo."}}];
+let lang='es',timer=null,playing=false,elapsed=0;
+const $=s=>document.querySelector(s);
+$('#wave').innerHTML=Array.from({length:56},(_,i)=>'<i style="height:'+(18+Math.abs(Math.sin(i*.55))*46)+'px;animation-delay:'+(i*0.05)+'s"></i>').join('');
+const words=['Waveform','Podcast','Tecnología','Cultura','Ciencia','Diseño','Negocios','Cada martes'];
+$('#ticker').innerHTML=(words.concat(words)).map(w=>'<span>'+w+' ✦</span>').join('');
+[...new Set(EP.map(e=>e.cat))].sort().forEach(c=>{const o=document.createElement('option');o.value=o.textContent=c;$('#cat').appendChild(o)});
+function render(){
+ const t=T[lang];document.documentElement.lang=lang;$('#langBtn').textContent=lang==='es'?'EN':'ES';
+ document.querySelectorAll('[data-i]').forEach(el=>{if(t[el.dataset.i])el.innerHTML=t[el.dataset.i]});
+ $('#q').placeholder=t.search;$('#cat').options[0].textContent=t.all;
+ $('#stats').innerHTML=t.stats.map(s=>'<div class="stat reveal"><b class="grad-text">'+s[0]+'</b>'+s[1]+'</div>').join('');
+ const q=$('#q').value.toLowerCase(),cat=$('#cat').value;
+ const list=EP.filter(e=>(!cat||e.cat===cat)&&(!q||(e.t[lang]+e.s[lang]+e.guest).toLowerCase().includes(q)));
+ $('#empty').hidden=list.length>0;
+ $('#episodeGrid').innerHTML=list.map(e=>'<article class="card reveal"><div class="art g-'+e.g+'"><span class="cat">'+e.cat+'</span><span class="num">#'+e.n+'</span></div><div class="card-body"><p class="meta">'+e.date+' · '+e.d+' min · '+t.guest+': '+e.guest+'</p><h3>'+e.t[lang]+'</h3><p>'+e.s[lang]+'</p><button class="btn btn-grad play" data-play="'+e.n+'">'+t.play+'</button> <button class="btn play" data-notes="'+e.n+'">'+t.notes+'</button><ul class="notes" id="notes-'+e.n+'">'+e.notes[lang].map(n=>'<li>'+n+'</li>').join('')+'</ul></div></article>').join('');
+ $('#hostGrid').innerHTML=HOSTS.map(h=>'<article class="card host reveal"><div class="avatar g-'+h.g+'">'+h.ini+'</div><div class="card-body"><h3>'+h.name+'</h3><p class="meta">'+h.role[lang]+'</p><p>'+h.bio[lang]+'</p></div></article>').join('');
+ document.querySelectorAll('[data-play]').forEach(b=>b.onclick=()=>startPlay(EP.find(e=>e.n==b.dataset.play)));
+ document.querySelectorAll('[data-notes]').forEach(b=>b.onclick=()=>document.getElementById('notes-'+b.dataset.notes).classList.toggle('open'));
+ observeReveals();
+}
+function startPlay(e){$('#player').classList.add('on');$('#nowPlaying').textContent='#'+e.n+' · '+e.t[lang];elapsed=0;playing=true;$('#togglePlay').textContent='⏸';clearInterval(timer);timer=setInterval(()=>{if(!playing)return;elapsed++;const total=e.d*60;$('#progress').style.width=Math.min(100,elapsed/total*100)+'%';$('#time').textContent=Math.floor(elapsed/60)+':'+String(elapsed%60).padStart(2,'0')+' / '+e.d+':00'},1000)}
+$('#togglePlay').onclick=()=>{playing=!playing;$('#togglePlay').textContent=playing?'⏸':'▶'};
+$('#langBtn').onclick=()=>{lang=lang==='es'?'en':'es';render()};
+$('#q').addEventListener('input',render);$('#cat').addEventListener('change',render);
+$('#contactForm').addEventListener('submit',ev=>{ev.preventDefault();const f=new FormData(ev.target),msg=$('#formMsg');const valid=f.get('name').trim()&&/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(f.get('email'))&&f.get('message').trim().length>=10;msg.className='msg '+(valid?'ok':'err');msg.textContent=valid?T[lang].ok:T[lang].err;if(valid)ev.target.reset()});
+function observeReveals(){const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting)x.target.classList.add('visible')}));document.querySelectorAll('.reveal').forEach(el=>io.observe(el))}
+render();
+</script>
+</body>
+</html>
