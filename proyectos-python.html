@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!DOCTYPE html><html lang="en" data-bs-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Python Projects · Wilmer Prada</title><meta name="description" content="Python Projects showcase by Wilmer Prada — responsive, fluid, animated.">
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 <style>:root{--a:#4ade80}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,sans-serif;background:#070b16;color:#eef2ff;overflow-x:hidden}
@@ -15,7 +15,31 @@ h1{font-size:clamp(2.4rem,7vw,5.2rem);font-weight:900;line-height:1.02;margin:.4
 .links{display:flex;gap:.6rem;margin-top:1.1rem;flex-wrap:wrap}.btn{background:var(--a);color:#081018;font-weight:800;border-radius:999px;padding:.55rem 1.1rem;text-decoration:none;transition:.3s}.btn:hover{transform:translateY(-2px)}.ghost{background:transparent;color:#fff;border:1px solid #ffffff3a}
 .reveal{opacity:0;transform:translateY(36px);transition:opacity .8s,transform .8s cubic-bezier(.2,.8,.2,1)}.reveal.in{opacity:1;transform:none}
 footer{text-align:center;padding:2.5rem 1rem;opacity:.75;border-top:1px solid #ffffff14}footer a{color:var(--a)}
-@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.reveal{opacity:1;transform:none}}/* contrast fix */.card,.body,.body h3,.card h3{color:#ffffff!important}.body p{color:#d7e0ff!important;opacity:1!important}.tags em{color:#ffffff!important;border-color:#ffffff55!important;opacity:1!important;background:#ffffff14}.ghost{color:#ffffff!important}footer{color:#d7e0ff!important;opacity:1!important}.sub{color:#e6ecff!important;opacity:1!important}</style></head>
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.reveal{opacity:1;transform:none}}/* contrast fix */.card,.body,.body h3,.card h3{color:#ffffff!important}.body p{color:#d7e0ff!important;opacity:1!important}.tags em{color:#ffffff!important;border-color:#ffffff55!important;opacity:1!important;background:#ffffff14}.ghost{color:#ffffff!important}footer{color:#d7e0ff!important;opacity:1!important}.sub{color:#e6ecff!important;opacity:1!important}/* contrast fix v2: Bootstrap dark vars + explicit readable text */
+:root{color-scheme:dark;--bs-body-bg:#070b16;--bs-body-color:#eef2ff;--bs-heading-color:#ffffff;--bs-secondary-color:#c9d4f5;--bs-card-bg:#101830;--bs-card-color:#ffffff;--bs-border-color:rgba(255,255,255,.18);--bs-link-color:#f5c451;--bs-link-hover-color:#ffd970}
+body{color:#eef2ff!important;background-color:#070b16}
+h1,h2,h3,h4,h5,h6{color:#ffffff!important}
+p,small,span,li,label{color:inherit}
+.hero p,.sub{color:#e6ecff!important;opacity:1!important}
+.card{background-color:#101830!important;color:#ffffff!important}
+.card .body,.card h3{color:#ffffff!important}
+.card .body p{color:#d7e0ff!important;opacity:1!important}
+.card .body small{color:#a5b4fc!important;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.card .price,.price{color:#facc15!important}
+.tags em{color:#ffffff!important;border-color:rgba(255,255,255,.4)!important;background:rgba(255,255,255,.08);opacity:1!important}
+.btn{color:#081018!important}.btn.ghost,.ghost{color:#ffffff!important;background:transparent!important}
+.lang button,.filters button,.cartbtn{color:#ffffff!important}
+.lang button.on,.filters button.on,.filters button:hover{color:#160a10!important}
+.add{color:#160a10!important}.checkout{color:#052e16!important}
+.drawer{background-color:#101830!important;color:#ffffff!important}
+.drawer h2,.drawer p,.drawer .row,.drawer span,.drawer b{color:#ffffff!important}
+.search input{background:#0d1528!important;color:#ffffff!important}
+.search input::placeholder{color:#c9d4f5!important;opacity:1}
+footer{color:#d7e0ff!important;opacity:1!important}
+footer a{color:#f5c451!important}
+a{color:#f5c451}
+.links a.btn{color:#081018!important}.links a.ghost{color:#ffffff!important}
+</style></head>
 <body><nav><div class="logo">WP<b>.</b> <span data-en="Python Projects" data-es="Proyectos Python">Python Projects</span></div>
 <div class="lang"><button id="en" class="on" onclick="setLang('en')">EN</button> <button id="es" onclick="setLang('es')">ES</button></div></nav>
 <header class="hero"><div data-en="✦ LIVE SHOWCASE" data-es="✦ ESCAPARATE EN VIVO">✦ LIVE SHOWCASE</div>
