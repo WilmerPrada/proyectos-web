@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — Fern &amp; Field</title>
+<meta name="description" content="Contact Fern & Field, a fictional urban plant studio: opening hours, visit information and a message form. ES/EN translator included.">
+<meta name="keywords" content="plant studio, indoor plants, Bootstrap 5, HTML, CSS, JavaScript, responsive design, ES EN">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+<a class="skip" href="#main" data-en="Skip to content" data-es="Saltar al contenido">Skip to content</a>
+<nav class="navbar navbar-expand-lg navbar-dark navbar-ff sticky-top" aria-label="Main">
+  <div class="container">
+    <a class="navbar-brand brand" href="index.html">🌿 Fern <span>&amp;</span> Field</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+<li class="nav-item"><a class="nav-link" href="index.html" data-en="Home" data-es="Inicio">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="shop.html" data-en="Shop" data-es="Tienda">Shop</a></li>
+<li class="nav-item"><a class="nav-link" href="care.html" data-en="Care Guide" data-es="Guía de cuidados">Care Guide</a></li>
+<li class="nav-item"><a class="nav-link" href="workshops.html" data-en="Workshops" data-es="Talleres">Workshops</a></li>
+<li class="nav-item"><a class="nav-link active" href="contact.html" data-en="Contact" data-es="Contacto">Contact</a></li>
+        <li class="nav-item ms-lg-3"><button id="langToggle" class="lang-btn" type="button">🌐 ES</button></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" style="padding:4rem 0 3rem"><div class="container">
+  <p class="eyebrow" data-en="✦ Contact" data-es="✦ Contacto">✦ Contact</p>
+  <h1 data-en="Come and say hello to the ferns" data-es="Ven a saludar a los helechos">Come and say hello to the ferns</h1>
+  <p class="lead" data-en="Visit the studio, ask a care question, or plan a green corner for your home or office." data-es="Visita el estudio, pregunta sobre cuidados o planifica un rincón verde para tu casa u oficina.">Visit the studio, ask a care question, or plan a green corner for your home or office.</p>
+</div></header>
+<main id="main"><section class="section"><div class="container"><div class="row g-5">
+  <div class="col-lg-5 reveal">
+    <h2 data-en="Opening hours" data-es="Horario">Opening hours</h2>
+    <table class="table table-ff mt-3"><tbody>
+      <tr><td data-en="Tuesday – Friday" data-es="Martes a viernes">Tuesday – Friday</td><td>10:00 – 19:00</td></tr>
+      <tr><td data-en="Saturday" data-es="Sábado">Saturday</td><td>10:00 – 15:00</td></tr>
+      <tr><td data-en="Sunday (workshops)" data-es="Domingo (talleres)">Sunday (workshops)</td><td>11:00 – 14:00</td></tr>
+      <tr><td data-en="Monday" data-es="Lunes">Monday</td><td data-en="Closed — plants rest too" data-es="Cerrado: las plantas también descansan">Closed — plants rest too</td></tr>
+    </tbody></table>
+    <h3 class="mt-4" data-en="Good to know" data-es="Conviene saber">Good to know</h3>
+    <ul>
+      <li data-en="Free repotting for plants bought here, during the first year." data-es="Trasplante gratuito el primer año para plantas compradas aquí.">Free repotting for plants bought here, during the first year.</li>
+      <li data-en="Bring a photo of your window and we will match the light." data-es="Trae una foto de tu ventana y ajustaremos la luz.">Bring a photo of your window and we will match the light.</li>
+      <li data-en="Dogs are welcome; the ferns do not mind." data-es="Los perros son bienvenidos; a los helechos no les importa.">Dogs are welcome; the ferns do not mind.</li>
+    </ul>
+  </div>
+  <div class="col-lg-7 reveal">
+    <h2 data-en="Send us a message" data-es="Envíanos un mensaje">Send us a message</h2>
+    <form id="contactForm" class="mt-4" novalidate>
+      <div class="row g-3">
+        <div class="col-md-6"><label class="form-label fw-bold" for="cName" data-en="Your name" data-es="Tu nombre">Your name</label>
+          <input id="cName" class="form-control" required placeholder="e.g. Alex Green" data-en-ph="e.g. Alex Green" data-es-ph="ej. Alex Verde">
+          <div class="invalid-feedback" data-en="Please tell us your name." data-es="Dinos tu nombre, por favor.">Please tell us your name.</div></div>
+        <div class="col-md-6"><label class="form-label fw-bold" for="cEmail" data-en="Email" data-es="Correo">Email</label>
+          <input id="cEmail" type="email" class="form-control" required placeholder="you@example.com">
+          <div class="invalid-feedback" data-en="A valid email helps us reply." data-es="Un correo válido nos ayuda a responder.">A valid email helps us reply.</div></div>
+        <div class="col-12"><label class="form-label fw-bold" for="cTopic" data-en="Topic" data-es="Tema">Topic</label>
+          <select id="cTopic" class="form-select">
+            <option data-en="Plant care question" data-es="Duda de cuidados">Plant care question</option>
+            <option data-en="Workshop enquiry" data-es="Consulta de talleres">Workshop enquiry</option>
+            <option data-en="Green corner for home or office" data-es="Rincón verde para casa u oficina">Green corner for home or office</option>
+            <option data-en="Something else" data-es="Otra cosa">Something else</option>
+          </select></div>
+        <div class="col-12"><label class="form-label fw-bold" for="cMsg" data-en="Message" data-es="Mensaje">Message</label>
+          <textarea id="cMsg" rows="5" class="form-control" required placeholder="Tell us about your plant, your window, or your idea…" data-en-ph="Tell us about your plant, your window, or your idea…" data-es-ph="Cuéntanos sobre tu planta, tu ventana o tu idea…"></textarea>
+          <div class="invalid-feedback" data-en="A few words help us help you." data-es="Unas palabras nos ayudan a ayudarte.">A few words help us help you.</div></div>
+      </div>
+      <button class="btn btn-terra mt-4" type="submit" data-en="Send message →" data-es="Enviar mensaje →">Send message →</button>
+      <div id="contactResult" role="status"></div>
+    </form>
+  </div>
+</div></div></section></main>
+<footer>
+  <div class="container d-flex flex-wrap justify-content-between gap-3">
+    <div><strong class="text-white">🌿 Fern &amp; Field</strong>
+      <p class="mb-0" data-en="A fictional plant studio, designed and built as a practice project." data-es="Un estudio de plantas ficticio, diseñado y construido como proyecto de práctica.">A fictional plant studio, designed and built as a practice project.</p></div>
+    <nav aria-label="Footer" class="d-flex gap-3 flex-wrap">
+      <a href="index.html" data-en="Home" data-es="Inicio">Home</a>
+      <a href="shop.html" data-en="Shop" data-es="Tienda">Shop</a>
+      <a href="care.html" data-en="Care Guide" data-es="Guía de cuidados">Care Guide</a>
+      <a href="workshops.html" data-en="Workshops" data-es="Talleres">Workshops</a>
+      <a href="contact.html" data-en="Contact" data-es="Contacto">Contact</a>
+    </nav>
+  </div>
+  <div class="container mt-3"><small>© 2026 Wilmer Prada. All rights reserved.</small></div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

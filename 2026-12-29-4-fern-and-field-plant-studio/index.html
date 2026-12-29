@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fern &amp; Field — Urban Plant Studio</title>
+<meta name="description" content="Fern & Field is a fictional urban plant studio: indoor plants, honest care guides and hands-on workshops. Built with HTML, Bootstrap 5, custom CSS and JavaScript, with an ES/EN translator.">
+<meta name="keywords" content="plant studio, indoor plants, Bootstrap 5, HTML, CSS, JavaScript, responsive design, ES EN">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+<a class="skip" href="#main" data-en="Skip to content" data-es="Saltar al contenido">Skip to content</a>
+<nav class="navbar navbar-expand-lg navbar-dark navbar-ff sticky-top" aria-label="Main">
+  <div class="container">
+    <a class="navbar-brand brand" href="index.html">🌿 Fern <span>&amp;</span> Field</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+        <li class="nav-item"><a class="nav-link active" href="index.html" data-en="Home" data-es="Inicio">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="shop.html" data-en="Shop" data-es="Tienda">Shop</a></li>
+        <li class="nav-item"><a class="nav-link" href="care.html" data-en="Care Guide" data-es="Guía de cuidados">Care Guide</a></li>
+        <li class="nav-item"><a class="nav-link" href="workshops.html" data-en="Workshops" data-es="Talleres">Workshops</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html" data-en="Contact" data-es="Contacto">Contact</a></li>
+        <li class="nav-item ms-lg-3"><button id="langToggle" class="lang-btn" type="button">🌐 ES</button></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6">
+        <p class="eyebrow" data-en="✦ Urban plant studio" data-es="✦ Estudio urbano de plantas">✦ Urban plant studio</p>
+        <h1><span data-en="A greener home," data-es="Un hogar más verde,">A greener home,</span> <em data-en="one leaf at a time." data-es="hoja a hoja.">one leaf at a time.</em></h1>
+        <p class="lead mt-3" data-en="Healthy indoor plants matched to your light, honest care advice with no jargon, and small workshops where you pot, prune and propagate with your own hands." data-es="Plantas de interior sanas según tu luz, consejos de cuidado honestos y sin tecnicismos, y talleres pequeños para trasplantar, podar y propagar con tus propias manos.">Healthy indoor plants matched to your light, honest care advice with no jargon, and small workshops where you pot, prune and propagate with your own hands.</p>
+        <div class="d-flex flex-wrap gap-3 mt-4">
+          <a class="btn btn-terra" href="shop.html" data-en="Browse the plants →" data-es="Ver las plantas →">Browse the plants →</a>
+          <a class="btn btn-ghost" href="care.html" data-en="Find my plant match" data-es="Encuentra mi planta ideal">Find my plant match</a>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <div class="greenhouse" aria-hidden="true">
+          <div class="arch"></div>
+          <div class="pot p1"><span class="plant">🌿</span><div class="vessel"></div></div>
+          <div class="pot p2"><span class="plant">🪴</span><div class="vessel"></div></div>
+          <div class="pot p3"><span class="plant">🌵</span><div class="vessel"></div></div>
+          <div class="badge-float" style="top:6%;left:2%" data-en="☀️ Matched to your light" data-es="☀️ Según tu luz">☀️ Matched to your light</div>
+          <div class="badge-float" style="bottom:14%;right:0;animation-delay:1.4s" data-en="🐾 Pet-safe picks" data-es="🐾 Seguras para mascotas">🐾 Pet-safe picks</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="section">
+    <div class="container">
+      <div class="row text-center g-4">
+        <div class="col-6 col-lg-3 reveal"><div class="stat-num" data-count="4800">0</div><p data-en="Plants rehomed" data-es="Plantas entregadas">Plants rehomed</p></div>
+        <div class="col-6 col-lg-3 reveal"><div class="stat-num" data-count="126">0</div><p data-en="Workshops held" data-es="Talleres impartidos">Workshops held</p></div>
+        <div class="col-6 col-lg-3 reveal"><div class="stat-num" data-count="96">0</div><p data-en="% still thriving after a year" data-es="% sanas tras un año">% still thriving after a year</p></div>
+        <div class="col-6 col-lg-3 reveal"><div class="stat-num" data-count="14">0</div><p data-en="Local growers we buy from" data-es="Cultivadores locales">Local growers we buy from</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <p class="eyebrow" style="color:var(--moss)" data-en="This week in the studio" data-es="Esta semana en el estudio">This week in the studio</p>
+      <h2 class="mb-4" data-en="Favourites from the greenhouse bench" data-es="Favoritas del invernadero">Favourites from the greenhouse bench</h2>
+      <div class="row g-4">
+        <div class="col-md-4 reveal"><article class="card-ff">
+          <div class="thumb" style="background:linear-gradient(135deg,#dcead4,#a8c3a0)">🌴</div>
+          <div class="p-4"><span class="chip" data-en="Bright light" data-es="Mucha luz">Bright light</span>
+          <h3 class="mt-2" data-en="Areca Palm" data-es="Palmera areca">Areca Palm</h3>
+          <p data-en="Feathery fronds that soften a sunny corner and forgive the odd missed watering." data-es="Frondas plumosas que suavizan un rincón soleado y perdonan algún riego olvidado.">Feathery fronds that soften a sunny corner and forgive the odd missed watering.</p>
+          <p class="price">€34.00</p><a href="shop.html" data-en="See it in the shop →" data-es="Verla en la tienda →">See it in the shop →</a></div>
+        </article></div>
+        <div class="col-md-4 reveal"><article class="card-ff">
+          <div class="thumb" style="background:linear-gradient(135deg,#f3e3c8,#e9b44c)">🐍</div>
+          <div class="p-4"><span class="chip" data-en="Low light" data-es="Poca luz">Low light</span><span class="chip" data-en="Easy care" data-es="Fácil cuidado">Easy care</span>
+          <h3 class="mt-2" data-en="Snake Plant" data-es="Sansevieria">Snake Plant</h3>
+          <p data-en="Architectural leaves, almost no fuss: water monthly and it simply carries on." data-es="Hojas arquitectónicas y casi sin cuidados: riega una vez al mes y sigue tan tranquila.">Architectural leaves, almost no fuss: water monthly and it simply carries on.</p>
+          <p class="price">€22.50</p><a href="shop.html" data-en="See it in the shop →" data-es="Verla en la tienda →">See it in the shop →</a></div>
+        </article></div>
+        <div class="col-md-4 reveal"><article class="card-ff">
+          <div class="thumb" style="background:linear-gradient(135deg,#f6d9c9,#c96f4a)">🌿</div>
+          <div class="p-4"><span class="chip" data-en="Pet-safe" data-es="Segura para mascotas">Pet-safe</span>
+          <h3 class="mt-2" data-en="Boston Fern" data-es="Helecho de Boston">Boston Fern</h3>
+          <p data-en="A lush, trailing classic that loves humidity — perfect above a bathroom shelf." data-es="Un clásico frondoso y colgante que ama la humedad: perfecto sobre una repisa del baño.">A lush, trailing classic that loves humidity — perfect above a bathroom shelf.</p>
+          <p class="price">€18.00</p><a href="shop.html" data-en="See it in the shop →" data-es="Verla en la tienda →">See it in the shop →</a></div>
+        </article></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2 class="mb-4" data-en="How it works" data-es="Cómo funciona">How it works</h2>
+      <div class="row g-4">
+        <div class="col-md-4 reveal"><div class="step-num">1</div>
+          <h3 class="mt-3" data-en="Tell us about your space" data-es="Cuéntanos tu espacio">Tell us about your space</h3>
+          <p data-en="Light, watering habits and pets: three questions in our care guide point you to the right plant." data-es="Luz, hábitos de riego y mascotas: tres preguntas en nuestra guía te llevan a la planta adecuada.">Light, watering habits and pets: three questions in our care guide point you to the right plant.</p></div>
+        <div class="col-md-4 reveal"><div class="step-num">2</div>
+          <h3 class="mt-3" data-en="Pick a healthy plant" data-es="Elige una planta sana">Pick a healthy plant</h3>
+          <p data-en="Every plant is checked leaf by leaf, potted in the right mix and labelled with plain-language care notes." data-es="Cada planta se revisa hoja a hoja, se trasplanta con la mezcla adecuada y lleva notas de cuidado claras.">Every plant is checked leaf by leaf, potted in the right mix and labelled with plain-language care notes.</p></div>
+        <div class="col-md-4 reveal"><div class="step-num">3</div>
+          <h3 class="mt-3" data-en="Grow with support" data-es="Crece con apoyo">Grow with support</h3>
+          <p data-en="Free repotting in the first year, seasonal care reminders and workshops when you want to level up." data-es="Trasplante gratuito el primer año, recordatorios de temporada y talleres para subir de nivel.">Free repotting in the first year, seasonal care reminders and workshops when you want to level up.</p></div>
+      </div>
+      <div class="row g-4 mt-3">
+        <div class="col-md-6 reveal"><div class="testimonial">
+          <p data-en="“I killed every plant I owned. Their match quiz gave me a snake plant two years ago — it has doubled in size and I finally feel like a plant person.”" data-es="«Mataba todas mis plantas. Su cuestionario me dio una sansevieria hace dos años: ha doblado su tamaño y por fin me siento persona de plantas».">“I killed every plant I owned. Their match quiz gave me a snake plant two years ago — it has doubled in size and I finally feel like a plant person.”</p>
+          <strong data-en="— Marta, first-time plant parent" data-es="— Marta, primeriza con las plantas">— Marta, first-time plant parent</strong>
+        </div></div>
+        <div class="col-md-6 reveal"><div class="testimonial">
+          <p data-en="“The propagation workshop was two hours of pure calm. I left with three cuttings, a labelled jar and the confidence to try it at home.”" data-es="«El taller de propagación fueron dos horas de pura calma. Salí con tres esquejes, un tarro etiquetado y confianza para probarlo en casa».">“The propagation workshop was two hours of pure calm. I left with three cuttings, a labelled jar and the confidence to try it at home.”</p>
+          <strong data-en="— Diego, workshop regular" data-es="— Diego, habitual de los talleres">— Diego, workshop regular</strong>
+        </div></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container d-flex flex-wrap justify-content-between gap-3">
+    <div><strong class="text-white">🌿 Fern &amp; Field</strong>
+      <p class="mb-0" data-en="A fictional plant studio, designed and built as a practice project." data-es="Un estudio de plantas ficticio, diseñado y construido como proyecto de práctica.">A fictional plant studio, designed and built as a practice project.</p></div>
+    <nav aria-label="Footer" class="d-flex gap-3 flex-wrap">
+      <a href="shop.html" data-en="Shop" data-es="Tienda">Shop</a>
+      <a href="care.html" data-en="Care Guide" data-es="Guía de cuidados">Care Guide</a>
+      <a href="workshops.html" data-en="Workshops" data-es="Talleres">Workshops</a>
+      <a href="contact.html" data-en="Contact" data-es="Contacto">Contact</a>
+    </nav>
+  </div>
+  <div class="container mt-3"><small>© 2026 Wilmer Prada. All rights reserved.</small></div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
