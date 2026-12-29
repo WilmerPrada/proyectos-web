@@ -39,6 +39,13 @@ footer{color:#d7e0ff!important;opacity:1!important}
 footer a{color:#f5c451!important}
 a{color:#f5c451}
 .links a.btn{color:#081018!important}.links a.ghost{color:#ffffff!important}
+
+/* button contrast v3: solid background + dark letters in every state (Bootstrap hover/focus was washing them out) */
+.links a.btn,.links a.btn:visited{background:var(--a)!important;background-color:var(--a)!important;color:#081018!important;border:2px solid var(--a)!important;font-weight:900!important;opacity:1!important;text-shadow:none!important;box-shadow:0 6px 18px rgba(0,0,0,.35)}
+.links a.btn:hover,.links a.btn:focus,.links a.btn:focus-visible,.links a.btn:active{background:#ffffff!important;background-color:#ffffff!important;color:#081018!important;border-color:#ffffff!important;outline:3px solid var(--a);outline-offset:2px}
+.links a.btn.ghost,.links a.btn.ghost:visited{background:#1b2748!important;background-color:#1b2748!important;color:#ffffff!important;border:2px solid #ffffff!important}
+.links a.btn.ghost:hover,.links a.btn.ghost:focus,.links a.btn.ghost:focus-visible,.links a.btn.ghost:active{background:#ffffff!important;background-color:#ffffff!important;color:#081018!important;border-color:#ffffff!important}
+.lang button.on,.lang button.on:hover,.filters button.on{background:var(--a)!important;color:#081018!important;border-color:var(--a)!important;font-weight:900!important}
 </style></head>
 <body><nav><div class="logo">WP<b>.</b> <span data-en="E-commerce" data-es="E-commerce">E-commerce</span></div>
 <div class="lang"><button id="en" class="on" onclick="setLang('en')">EN</button> <button id="es" onclick="setLang('es')">ES</button></div></nav>
