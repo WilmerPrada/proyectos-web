@@ -15,6 +15,7 @@ Complete, professional websites with **HTML5, CSS and JavaScript**, each in its 
 
 | Date | Project | Theme | Technologies | What's inside |
 |---|---|---|---|---|
+| 2026-12-29 | [Waveform Podcast Studio](2026-12-29-1-waveform-podcast-studio/) · [▶ Live demo](https://wilmerprada.github.io/proyectos-web/2026-12-29-1-waveform-podcast-studio/) | Podcast studio | HTML · CSS · JS | Fluid responsive design with striking display type, animated waveform and marquee, 6 episodes with search, category filter, show notes and simulated player, hosts, contact form validation and ES/EN toggle. Dark ink with violet, coral and amber gradients |
 | 2026-12-28 | [Casa Solana](2026-12-28-4-casa-solana-hotel/) | Boutique coastal hotel | HTML · Bootstrap 5 · CSS · JS | CSS sea-scene hero, animated counters, 6 rooms with filters, experiences, dining menu, instant booking price calculator, testimonial slider and ES/EN translator. Deep sea ink, warm sand, terracotta and olive palette |
 | 2026-12-26 | [Barbería Central](2026-12-26-reservas-barberia/) | Barbershop & bookings | HTML · CSS · JS | Home with booking, services with prices, about and contact |
 | 2026-12-27 | [Noche Clara](2026-12-27-club-astronomia-noche-clara/) | Astronomy club | HTML · CSS · JS | Animated canvas star field, activities with filter, CSS gallery with modal, sky guide and booking. Dark-blue and amber night design |
