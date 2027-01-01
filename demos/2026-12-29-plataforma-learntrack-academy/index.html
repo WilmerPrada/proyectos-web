@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="LearnTrack Academy — a short professional platform to manage courses, students and enrollments with Python, Flask and SQLite.">
+  <title>Dashboard · LearnTrack Academy</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎓</text></svg>">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="static/css/style.css" rel="stylesheet">
+</head>
+<body>
+  <a class="visually-hidden-focusable" href="#main"
+     data-en="Skip to content" data-es="Saltar al contenido">Skip to content</a>
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark lt-nav" aria-label="Main">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#">🎓 LearnTrack <span class="lt-accent">Academy</span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false"
+                aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav me-auto">
+            <li class="nav-item"><a class="nav-link" href="#"
+                data-en="Dashboard" data-es="Panel">Dashboard</a></li>
+            <li class="nav-item"><a class="nav-link" href="#"
+                data-en="Courses" data-es="Cursos">Courses</a></li>
+            <li class="nav-item"><a class="nav-link" href="#"
+                data-en="Students" data-es="Alumnos">Students</a></li>
+            <li class="nav-item"><a class="nav-link" href="#"
+                data-en="Enrollments" data-es="Matrículas">Enrollments</a></li>
+            <li class="nav-item"><a class="nav-link" href="#"
+                data-en="Help" data-es="Ayuda">Help</a></li>
+          </ul>
+          <button id="langToggle" type="button" class="btn btn-outline-light btn-sm fw-bold"
+                  aria-label="Switch language / Cambiar idioma">ES / EN</button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" class="container py-4">
+    
+      
+    
+    
+<section class="lt-hero mb-4">
+  <h1 class="fw-bold" data-en="Courses, students and enrollments — in one place."
+      data-es="Cursos, alumnos y matrículas, en un solo lugar.">Courses, students and enrollments — in one place.</h1>
+  <p class="lead mb-3"
+     data-en="A short professional platform built with Python, Flask and SQLite. Every number below comes from the live database."
+     data-es="Una plataforma corta y profesional hecha con Python, Flask y SQLite. Cada cifra viene de la base de datos en vivo.">A short professional platform built with Python, Flask and SQLite. Every number below comes from the live database.</p>
+  <a class="btn btn-warning fw-bold" href="#"
+     data-en="+ New course" data-es="+ Nuevo curso">+ New course</a>
+  <a class="btn btn-outline-light" href="#"
+     data-en="Enroll a student" data-es="Matricular un alumno">Enroll a student</a>
+</section>
+
+<section class="row g-3 mb-4" aria-label="Key figures">
+  <div class="col-6 col-lg-3"><div class="card lt-stat text-center py-3">
+    <div class="display-6">6</div>
+    <div data-en="Courses" data-es="Cursos">Courses</div></div></div>
+  <div class="col-6 col-lg-3"><div class="card lt-stat text-center py-3">
+    <div class="display-6">8</div>
+    <div data-en="Students" data-es="Alumnos">Students</div></div></div>
+  <div class="col-6 col-lg-3"><div class="card lt-stat text-center py-3">
+    <div class="display-6">9</div>
+    <div data-en="Confirmed enrollments" data-es="Matrículas confirmadas">Confirmed enrollments</div></div></div>
+  <div class="col-6 col-lg-3"><div class="card lt-stat text-center py-3">
+    <div class="display-6">€1750</div>
+    <div data-en="Enrollment value" data-es="Valor de matrículas">Enrollment value</div></div></div>
+</section>
+
+<section class="row g-3">
+  <div class="col-lg-6">
+    <div class="card lt-card"><div class="card-body">
+      <h2 class="h5" data-en="Most popular courses" data-es="Cursos más populares">Most popular courses</h2>
+      
+        <div class="d-flex justify-content-between mt-3">
+          <a href="#">Python from Zero</a>
+          <span class="text-muted">2 / 24</span>
+        </div>
+        <div class="progress" role="progressbar" aria-valuenow="2"
+             aria-valuemin="0" aria-valuemax="24" aria-label="Python from Zero">
+          <div class="progress-bar" style="width: 8.3%"></div>
+        </div>
+      
+        <div class="d-flex justify-content-between mt-3">
+          <a href="#">English for Developers</a>
+          <span class="text-muted">2 / 30</span>
+        </div>
+        <div class="progress" role="progressbar" aria-valuenow="2"
+             aria-valuemin="0" aria-valuemax="30" aria-label="English for Developers">
+          <div class="progress-bar" style="width: 6.7%"></div>
+        </div>
+      
+        <div class="d-flex justify-content-between mt-3">
+          <a href="#">Flask Web APIs</a>
+          <span class="text-muted">2 / 18</span>
+        </div>
+        <div class="progress" role="progressbar" aria-valuenow="2"
+             aria-valuemin="0" aria-valuemax="18" aria-label="Flask Web APIs">
+          <div class="progress-bar" style="width: 11.1%"></div>
+        </div>
+      
+        <div class="d-flex justify-content-between mt-3">
+          <a href="#">UI Design Basics</a>
+          <span class="text-muted">1 / 16</span>
+        </div>
+        <div class="progress" role="progressbar" aria-valuenow="1"
+             aria-valuemin="0" aria-valuemax="16" aria-label="UI Design Basics">
+          <div class="progress-bar" style="width: 6.2%"></div>
+        </div>
+      
+    </div></div>
+  </div>
+  <div class="col-lg-6">
+    <div class="card lt-card"><div class="card-body">
+      <h2 class="h5" data-en="Latest enrollments" data-es="Matrículas recientes">Latest enrollments</h2>
+      <ul class="list-group list-group-flush">
+        
+          <li class="list-group-item d-flex justify-content-between align-items-center px-0">
+            <span><strong>Farah Haddad</strong> →
+              <a href="#">UI Design Basics</a></span>
+            <span class="badge lt-badge-waitlisted">Waitlisted</span>
+          </li>
+        
+          <li class="list-group-item d-flex justify-content-between align-items-center px-0">
+            <span><strong>Carlos Mendez</strong> →
+              <a href="#">English for Developers</a></span>
+            <span class="badge lt-badge-confirmed">Confirmed</span>
+          </li>
+        
+          <li class="list-group-item d-flex justify-content-between align-items-center px-0">
+            <span><strong>Beatriz Lima</strong> →
+              <a href="#">English for Developers</a></span>
+            <span class="badge lt-badge-confirmed">Confirmed</span>
+          </li>
+        
+          <li class="list-group-item d-flex justify-content-between align-items-center px-0">
+            <span><strong>Hugo Martin</strong> →
+              <a href="#">Cybersecurity Essentials</a></span>
+            <span class="badge lt-badge-confirmed">Confirmed</span>
+          </li>
+        
+          <li class="list-group-item d-flex justify-content-between align-items-center px-0">
+            <span><strong>Greta Lindqvist</strong> →
+              <a href="#">UI Design Basics</a></span>
+            <span class="badge lt-badge-confirmed">Confirmed</span>
+          </li>
+        
+          <li class="list-group-item d-flex justify-content-between align-items-center px-0">
+            <span><strong>Farah Haddad</strong> →
+              <a href="#">Data Analysis with Pandas</a></span>
+            <span class="badge lt-badge-completed">Completed</span>
+          </li>
+        
+      </ul>
+    </div></div>
+  </div>
+</section>
+
+  </main>
+
+  <footer class="lt-footer mt-auto">
+    <div class="container py-3 d-flex flex-wrap justify-content-between gap-2">
+      <span>© 2027 Wilmer Prada. <span data-en="All rights reserved." data-es="Todos los derechos reservados.">All rights reserved.</span></span>
+      <span data-en="Demo platform · Python · Flask · SQLite · Bootstrap 5"
+            data-es="Plataforma de demostración · Python · Flask · SQLite · Bootstrap 5">Demo platform · Python · Flask · SQLite · Bootstrap 5</span>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="static/js/i18n.js"></script>
+  
+</body>
+</html>

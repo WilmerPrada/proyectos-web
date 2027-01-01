@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tidepool Marine Aquarium — Home</title>
+  <meta name="description" content="Tidepool Marine Aquarium — a fictional aquarium website built with Python (Flask) and Bootstrap 5 by Wilmer Prada. Exhibits, events, tickets and conservation.">
+  <meta name="keywords" content="python, flask, bootstrap 5, aquarium, jinja2, responsive design, bilingual">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🐠</text></svg>">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="static/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-en="Skip to content" data-es="Saltar al contenido">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg" aria-label="Main navigation">
+      <div class="container">
+        <a class="navbar-brand brand" href="#">
+          <span aria-hidden="true">🐠</span> Tidepool
+          <small data-en="Marine Aquarium" data-es="Acuario Marino">Marine Aquarium</small>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false"
+                aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+            <li class="nav-item"><a class="nav-link active" href="#" data-en="Home" data-es="Inicio">Home</a></li>
+            <li class="nav-item"><a class="nav-link " href="#" data-en="Exhibits" data-es="Hábitats">Exhibits</a></li>
+            <li class="nav-item"><a class="nav-link " href="#" data-en="Events" data-es="Eventos">Events</a></li>
+            <li class="nav-item"><a class="nav-link " href="#" data-en="Conservation" data-es="Conservación">Conservation</a></li>
+            <li class="nav-item"><a class="nav-link btn-tickets " href="#" data-en="Tickets" data-es="Entradas">Tickets</a></li>
+            <li class="nav-item ms-lg-2">
+              <button id="langToggle" class="btn-lang" type="button" aria-label="Traducir al español">ES</button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    
+
+<section class="hero">
+  <span class="bubble hb1" aria-hidden="true"></span>
+  <span class="bubble hb2" aria-hidden="true"></span>
+  <span class="bubble hb3" aria-hidden="true"></span>
+  <span class="bubble hb4" aria-hidden="true"></span>
+  <span class="bubble hb5" aria-hidden="true"></span>
+  <div class="container position-relative">
+    <p class="eyebrow" data-en="Open every day · Fictional aquarium" data-es="Abierto todos los días · Acuario ficticio">Open every day · Fictional aquarium</p>
+    <h1 data-en="The ocean, one tidepool at a time." data-es="El océano, poza a poza.">The ocean, one tidepool at a time.</h1>
+    <p class="hero-lead"
+       data-en="Nine habitats, hundreds of species and one very curious octopus. Walk the shark tunnel, drift with the jellyfish and meet the otters — all in a single visit."
+       data-es="Nueve hábitats, cientos de especies y un pulpo muy curioso. Cruza el túnel de tiburones, deriva con las medusas y conoce a las nutrias, todo en una sola visita.">
+      Nine habitats, hundreds of species and one very curious octopus. Walk the shark tunnel, drift with the jellyfish and meet the otters — all in a single visit.</p>
+    <div class="d-flex flex-wrap gap-3 mt-4">
+      <a class="btn btn-coral btn-lg" href="#" data-en="Book tickets" data-es="Reservar entradas">Book tickets</a>
+      <a class="btn btn-ghost-light btn-lg" href="#" data-en="Explore exhibits" data-es="Explorar hábitats">Explore exhibits</a>
+    </div>
+    <div class="hero-badges">
+      <span class="hero-badge">🦈 <span data-en="Shark tunnel" data-es="Túnel de tiburones">Shark tunnel</span></span>
+      <span class="hero-badge">🪼 <span data-en="Jellyfish drift" data-es="Deriva de medusas">Jellyfish drift</span></span>
+      <span class="hero-badge">🦦 <span data-en="Rescued otters" data-es="Nutrias rescatadas">Rescued otters</span></span>
+    </div>
+  </div>
+  <div class="wave" aria-hidden="true"></div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="row text-center g-4 stats-row">
+      <div class="col-6 col-md-3">
+        <p class="stat-number"><span class="counter" data-target="9">0</span></p>
+        <p class="stat-label" data-en="Habitats to explore" data-es="Hábitats para explorar">Habitats to explore</p>
+      </div>
+      <div class="col-6 col-md-3">
+        <p class="stat-number"><span class="counter" data-target="292">0</span></p>
+        <p class="stat-label" data-en="Species on show" data-es="Especies en exhibición">Species on show</p>
+      </div>
+      <div class="col-6 col-md-3">
+        <p class="stat-number">3.9M</p>
+        <p class="stat-label" data-en="Litres of water" data-es="Litros de agua">Litres of water</p>
+      </div>
+      <div class="col-6 col-md-3">
+        <p class="stat-number"><span class="counter" data-target="214">0</span></p>
+        <p class="stat-label" data-en="Animals rescued &amp; released" data-es="Animales rescatados y liberados">Animals rescued &amp; released</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-sand">
+  <div class="container">
+    <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4">
+      <div>
+        <p class="eyebrow eyebrow-dark" data-en="Start here" data-es="Empieza aquí">Start here</p>
+        <h2 data-en="Featured habitats" data-es="Hábitats destacados">Featured habitats</h2>
+      </div>
+      <a class="btn btn-outline-aqua" href="#" data-en="See all nine habitats" data-es="Ver los nueve hábitats">See all nine habitats</a>
+    </div>
+    <div class="row g-4">
+      
+      <div class="col-md-6 col-lg-4"><article class="exhibit-card h-100">
+  <div class="exhibit-art zone-open-ocean" aria-hidden="true">
+    <span class="exhibit-emoji">🦈</span>
+    <span class="bubble b1"></span><span class="bubble b2"></span><span class="bubble b3"></span>
+  </div>
+  <div class="exhibit-body">
+    <p class="exhibit-zone" data-en="Open Ocean" data-es="Océano abierto">Open Ocean</p>
+    <h3><a href="#" data-en="The Blue Passage" data-es="El Paso Azul">The Blue Passage</a></h3>
+    <p data-en="Walk through a 30-metre tunnel while sharks and rays glide overhead." data-es="Camina por un túnel de 30 metros mientras tiburones y rayas pasan sobre ti.">Walk through a 30-metre tunnel while sharks and rays glide overhead.</p>
+    <ul class="exhibit-meta">
+      <li>🐟 42 <span data-en="species" data-es="especies">species</span></li>
+      <li>⏱️ 25 min</li>
+      <li>🌡️ 21 °C</li>
+    </ul>
+    <a class="btn btn-outline-aqua btn-sm" href="#"
+       data-en="Discover this habitat" data-es="Descubre este hábitat">Discover this habitat</a>
+  </div>
+</article></div>
+      
+      <div class="col-md-6 col-lg-4"><article class="exhibit-card h-100">
+  <div class="exhibit-art zone-open-ocean" aria-hidden="true">
+    <span class="exhibit-emoji">🌿</span>
+    <span class="bubble b1"></span><span class="bubble b2"></span><span class="bubble b3"></span>
+  </div>
+  <div class="exhibit-body">
+    <p class="exhibit-zone" data-en="Open Ocean" data-es="Océano abierto">Open Ocean</p>
+    <h3><a href="#" data-en="Kelp Forest" data-es="Bosque de Kelp">Kelp Forest</a></h3>
+    <p data-en="Towering kelp, garibaldi fish and a surge machine that breathes like the tide." data-es="Kelp gigante, peces garibaldi y una máquina de oleaje que respira como la marea.">Towering kelp, garibaldi fish and a surge machine that breathes like the tide.</p>
+    <ul class="exhibit-meta">
+      <li>🐟 28 <span data-en="species" data-es="especies">species</span></li>
+      <li>⏱️ 15 min</li>
+      <li>🌡️ 14 °C</li>
+    </ul>
+    <a class="btn btn-outline-aqua btn-sm" href="#"
+       data-en="Discover this habitat" data-es="Descubre este hábitat">Discover this habitat</a>
+  </div>
+</article></div>
+      
+      <div class="col-md-6 col-lg-4"><article class="exhibit-card h-100">
+  <div class="exhibit-art zone-coral-reef" aria-hidden="true">
+    <span class="exhibit-emoji">🪸</span>
+    <span class="bubble b1"></span><span class="bubble b2"></span><span class="bubble b3"></span>
+  </div>
+  <div class="exhibit-body">
+    <p class="exhibit-zone" data-en="Coral Reef" data-es="Arrecife de coral">Coral Reef</p>
+    <h3><a href="#" data-en="Coral Gardens" data-es="Jardines de Coral">Coral Gardens</a></h3>
+    <p data-en="Living coral grown in-house, from frag to reef over nine years." data-es="Coral vivo cultivado aquí, de fragmento a arrecife en nueve años.">Living coral grown in-house, from frag to reef over nine years.</p>
+    <ul class="exhibit-meta">
+      <li>🐟 96 <span data-en="species" data-es="especies">species</span></li>
+      <li>⏱️ 20 min</li>
+      <li>🌡️ 26 °C</li>
+    </ul>
+    <a class="btn btn-outline-aqua btn-sm" href="#"
+       data-en="Discover this habitat" data-es="Descubre este hábitat">Discover this habitat</a>
+  </div>
+</article></div>
+      
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="row g-4 align-items-center">
+      <div class="col-lg-6">
+        <p class="eyebrow eyebrow-dark" data-en="Plan your day" data-es="Planifica tu día">Plan your day</p>
+        <h2 data-en="A perfect visit, in three stops" data-es="Una visita perfecta, en tres paradas">A perfect visit, in three stops</h2>
+        <ol class="steps">
+          <li>
+            <strong data-en="Morning in the Open Ocean" data-es="Mañana en el Océano abierto">Morning in the Open Ocean</strong>
+            <span data-en="Arrive at 09:30, watch the penguin march and walk the shark tunnel before the crowds."
+                  data-es="Llega a las 09:30, mira el desfile de pingüinos y cruza el túnel de tiburones antes de las multitudes.">Arrive at 09:30, watch the penguin march and walk the shark tunnel before the crowds.</span>
+          </li>
+          <li>
+            <strong data-en="Midday on the Coral Reef" data-es="Mediodía en el Arrecife de coral">Midday on the Coral Reef</strong>
+            <span data-en="Coral gardens, the jellyfish room and the seahorse nursery, with the diver talk at 12:30."
+                  data-es="Jardines de coral, la sala de medusas y la guardería de caballitos, con la charla de buzos a las 12:30.">Coral gardens, the jellyfish room and the seahorse nursery, with the diver talk at 12:30.</span>
+          </li>
+          <li>
+            <strong data-en="Afternoon by the river" data-es="Tarde junto al río">Afternoon by the river</strong>
+            <span data-en="Finish with the otters' enrichment session and the archerfish demonstration."
+                  data-es="Termina con la sesión de enriquecimiento de las nutrias y la demostración del pez arquero.">Finish with the otters' enrichment session and the archerfish demonstration.</span>
+          </li>
+        </ol>
+        <a class="btn btn-coral" href="#" data-en="See today's events" data-es="Ver los eventos de hoy">See today's events</a>
+      </div>
+      <div class="col-lg-6">
+        <div class="visit-card">
+          <h3 data-en="Tickets from €11" data-es="Entradas desde 11 €">Tickets from €11</h3>
+          <ul class="price-list">
+            <li><span data-en="Adult" data-es="Adulto">Adult</span><strong>€18</strong></li>
+            <li><span data-en="Child (3–12)" data-es="Niño (3–12)">Child (3–12)</span><strong>€11</strong></li>
+            <li><span data-en="Senior (65+)" data-es="Mayor (65+)">Senior (65+)</span><strong>€13</strong></li>
+            <li><span data-en="Under 3" data-es="Menores de 3">Under 3</span><strong data-en="Free" data-es="Gratis">Free</strong></li>
+          </ul>
+          <p data-en="Book a timed entry slot and skip the queue. Every ticket funds rescue and release work."
+             data-es="Reserva una franja horaria y evita la cola. Cada entrada financia rescates y liberaciones.">
+            Book a timed entry slot and skip the queue. Every ticket funds rescue and release work.</p>
+          <a class="btn btn-aqua w-100" href="#" data-en="Check availability" data-es="Consultar disponibilidad">Check availability</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-5">
+          <p class="footer-brand">🐠 Tidepool</p>
+          <p data-en="A fictional aquarium, built as a Python practice project. Every animal, event and price on this site is invented."
+             data-es="Un acuario ficticio, creado como proyecto de práctica en Python. Cada animal, evento y precio de este sitio es inventado.">
+            A fictional aquarium, built as a Python practice project. Every animal, event and price on this site is invented.</p>
+        </div>
+        <div class="col-md-3">
+          <p class="footer-title" data-en="Explore" data-es="Explora">Explore</p>
+          <ul class="footer-links">
+            <li><a href="#" data-en="Exhibits" data-es="Hábitats">Exhibits</a></li>
+            <li><a href="#" data-en="Events" data-es="Eventos">Events</a></li>
+            <li><a href="#" data-en="Conservation" data-es="Conservación">Conservation</a></li>
+            <li><a href="#" data-en="Tickets &amp; visit" data-es="Entradas y visita">Tickets &amp; visit</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <p class="footer-title" data-en="Opening hours" data-es="Horario">Opening hours</p>
+          <ul class="footer-links">
+            <li data-en="Monday – Friday · 09:30 – 18:00" data-es="Lunes a viernes · 09:30 – 18:00">Monday – Friday · 09:30 – 18:00</li>
+            <li data-en="Saturday – Sunday · 09:00 – 19:00" data-es="Sábado y domingo · 09:00 – 19:00">Saturday – Sunday · 09:00 – 19:00</li>
+            <li data-en="Last entry one hour before closing" data-es="Última entrada una hora antes del cierre">Last entry one hour before closing</li>
+          </ul>
+        </div>
+      </div>
+      <hr>
+      <p class="copyright">© 2026 Wilmer Prada. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="static/js/main.js"></script>
+  <script src="static/js/i18n.js"></script>
+  
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard · StockPilot</title>
+<meta name="description" content="StockPilot: a short professional inventory platform built with Python, Flask and SQLite by Wilmer Prada.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📦</text></svg>">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="static/css/style.css" rel="stylesheet">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark sp-nav sticky-top">
+ <div class="container">
+  <a class="navbar-brand fw-bold" href="#">📦 StockPilot</a>
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Menu"><span class="navbar-toggler-icon"></span></button>
+  <div class="collapse navbar-collapse" id="nav">
+   <ul class="navbar-nav me-auto">
+    <li class="nav-item"><a class="nav-link" href="#" data-en="Dashboard" data-es="Panel">Dashboard</a></li>
+    <li class="nav-item"><a class="nav-link" href="#" data-en="Products" data-es="Productos">Products</a></li>
+    <li class="nav-item"><a class="nav-link" href="#" data-en="Suppliers" data-es="Proveedores">Suppliers</a></li>
+    <li class="nav-item"><a class="nav-link" href="#" data-en="Movements" data-es="Movimientos">Movements</a></li>
+    <li class="nav-item"><a class="nav-link" href="#" data-en="Help" data-es="Ayuda">Help</a></li>
+   </ul>
+   <a class="btn btn-warning btn-sm fw-bold me-2" href="#" data-en="+ New product" data-es="+ Nuevo producto">+ New product</a>
+   <button id="langToggle" type="button" class="btn btn-outline-light btn-sm fw-bold" aria-label="Traducir al español">ES</button>
+  </div>
+ </div>
+</nav>
+<main class="container py-4">
+
+ 
+
+
+<section class="hero p-4 p-md-5 mb-4">
+ <p class="eyebrow" data-en="Inventory platform" data-es="Plataforma de inventario">Inventory platform</p>
+ <h1 data-en="Know what you have. Reorder before you run out." data-es="Sabe lo que tienes. Repón antes de quedarte sin stock.">Know what you have. Reorder before you run out.</h1>
+ <p class="lead mb-0" data-en="Products, suppliers and every stock movement, stored in SQLite and managed from a clean, fast interface." data-es="Productos, proveedores y cada movimiento de stock, guardados en SQLite y gestionados desde una interfaz limpia y rápida.">Products, suppliers and every stock movement, stored in SQLite and managed from a clean, fast interface.</p>
+</section>
+<div class="row g-3 mb-4">
+ 
+ <div class="col-6 col-lg-2"><div class="stat card h-100"><div class="card-body"><div class="fs-3">🧾</div><div class="fs-3 fw-bold">8</div><div class="text-muted small" data-en="Products" data-es="Productos">Products</div></div></div></div>
+ 
+ <div class="col-6 col-lg-2"><div class="stat card h-100"><div class="card-body"><div class="fs-3">📦</div><div class="fs-3 fw-bold">663</div><div class="text-muted small" data-en="Units in stock" data-es="Unidades en stock">Units in stock</div></div></div></div>
+ 
+ <div class="col-6 col-lg-2"><div class="stat card h-100"><div class="card-body"><div class="fs-3">💶</div><div class="fs-3 fw-bold">2901.36</div><div class="text-muted small" data-en="Stock value (€)" data-es="Valor del stock (€)">Stock value (€)</div></div></div></div>
+ 
+ <div class="col-6 col-lg-2"><div class="stat card h-100"><div class="card-body"><div class="fs-3">⚠️</div><div class="fs-3 fw-bold">3</div><div class="text-muted small" data-en="Low-stock alerts" data-es="Alertas de stock bajo">Low-stock alerts</div></div></div></div>
+ 
+ <div class="col-6 col-lg-2"><div class="stat card h-100"><div class="card-body"><div class="fs-3">🚚</div><div class="fs-3 fw-bold">3</div><div class="text-muted small" data-en="Suppliers" data-es="Proveedores">Suppliers</div></div></div></div>
+ 
+ <div class="col-6 col-lg-2"><div class="stat card h-100"><div class="card-body"><div class="fs-3">🔁</div><div class="fs-3 fw-bold">4</div><div class="text-muted small" data-en="Movements" data-es="Movimientos">Movements</div></div></div></div>
+ 
+</div>
+<div class="row g-4">
+ <div class="col-lg-6"><div class="card h-100"><div class="card-body">
+  <h2 class="h5" data-en="⚠️ Needs reordering" data-es="⚠️ Necesita reposición">⚠️ Needs reordering</h2>
+  <ul class="list-group list-group-flush"><li class="list-group-item d-flex justify-content-between"><a href="#">Microfibre Cloths (10)</a><span class="badge text-bg-danger">7 / 20</span></li><li class="list-group-item d-flex justify-content-between"><a href="#">Wireless Mouse</a><span class="badge text-bg-danger">9 / 15</span></li><li class="list-group-item d-flex justify-content-between"><a href="#">Gel Pen Pack (12)</a><span class="badge text-bg-danger">18 / 25</span></li></ul>
+  
+ </div></div></div>
+ <div class="col-lg-6"><div class="card h-100"><div class="card-body">
+  <h2 class="h5" data-en="🔁 Latest movements" data-es="🔁 Últimos movimientos">🔁 Latest movements</h2>
+  <ul class="list-group list-group-flush"><li class="list-group-item d-flex justify-content-between"><span>Shipping Box Medium <small class="text-muted">SP-3001</small></span><span class="badge text-bg-success">+200</span></li><li class="list-group-item d-flex justify-content-between"><span>Wireless Mouse <small class="text-muted">SP-2002</small></span><span class="badge text-bg-secondary">-6</span></li><li class="list-group-item d-flex justify-content-between"><span>Gel Pen Pack (12) <small class="text-muted">SP-1002</small></span><span class="badge text-bg-secondary">-12</span></li><li class="list-group-item d-flex justify-content-between"><span>A4 Recycled Notebook <small class="text-muted">SP-1001</small></span><span class="badge text-bg-success">+150</span></li></ul>
+ </div></div></div>
+</div>
+</main>
+<footer class="sp-footer"><div class="container d-flex flex-wrap justify-content-between gap-2">
+<span>© 2026 Wilmer Prada. <span data-en="All rights reserved." data-es="Todos los derechos reservados.">All rights reserved.</span></span>
+<span data-en="Fictional demo data · Python · Flask · SQLite · Bootstrap 5" data-es="Datos ficticios de demostración · Python · Flask · SQLite · Bootstrap 5">Fictional demo data · Python · Flask · SQLite · Bootstrap 5</span>
+</div></footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="static/js/i18n.js"></script>
+</body></html>

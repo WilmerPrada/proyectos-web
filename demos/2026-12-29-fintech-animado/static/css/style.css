@@ -1,0 +1,49 @@
+/* Velora - fictional fintech design. © 2026 Wilmer Prada. All rights reserved. */
+:root{--ink:#10131f;--violet:#6c4cf1;--coral:#ff6b57;--mint:#2fd4a7;--bg:#f7f7fb;--muted:#5b6178}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;padding-top:76px}
+h1{font-size:clamp(2.6rem,7vw,5.2rem);font-weight:850;letter-spacing:-.03em;line-height:1.02}
+h2{font-size:clamp(1.9rem,4vw,3rem);font-weight:800;letter-spacing:-.02em}
+.grad{background:linear-gradient(90deg,var(--violet),var(--coral));-webkit-background-clip:text;background-clip:text;color:transparent}
+.eyebrow{letter-spacing:.28em;text-transform:uppercase;font-size:.78rem;font-weight:800;color:var(--violet)}
+.eyebrow.light{color:var(--mint)}
+.vel-nav{background:rgba(247,247,251,.88);backdrop-filter:blur(14px);border-bottom:1px solid #10131f14}
+.brand{font-weight:900;font-size:1.45rem;letter-spacing:-.02em}
+.hero{position:relative;overflow:hidden;padding:4.5rem 0 6rem;background:radial-gradient(800px 420px at 85% -10%,#6c4cf133,transparent),radial-gradient(700px 400px at 0 110%,#2fd4a72e,transparent)}
+.orb{position:absolute;border-radius:50%;filter:blur(2px);opacity:.55;animation:float 9s ease-in-out infinite}
+.orb-a{width:340px;height:340px;right:-90px;top:-90px;background:linear-gradient(135deg,var(--violet),var(--coral))}
+.orb-b{width:220px;height:220px;left:-70px;bottom:-60px;background:linear-gradient(135deg,var(--mint),#4cc9f1);animation-delay:-4s}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-22px)}}
+.stats strong{display:block;font-size:1.8rem}.stats small{color:var(--muted)}
+.phone{position:relative;z-index:2;max-width:380px;margin:0 auto;background:#fff;border-radius:44px;padding:1.6rem;box-shadow:0 40px 90px #10131f33;border:10px solid var(--ink);transition:transform .25s}
+.phone-top{display:flex;justify-content:space-between;font-weight:800}
+.balance-label{color:var(--muted);margin:1.2rem 0 0}.balance{font-size:2.6rem;font-weight:850;letter-spacing:-.03em;margin:0}
+.mini-chart{display:flex;align-items:flex-end;gap:8px;height:90px;margin:1rem 0}
+.mini-chart i{flex:1;height:var(--h);border-radius:8px 8px 3px 3px;background:linear-gradient(180deg,var(--violet),var(--coral));transform-origin:bottom;animation:grow 1.1s ease both}
+@keyframes grow{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+.tx{display:flex;justify-content:space-between;padding:.65rem 0;border-top:1px solid #10131f12}
+.float-card{position:absolute;z-index:3;background:#fff;border-radius:20px;padding:.9rem 1.1rem;box-shadow:0 24px 50px #10131f2b;display:flex;flex-direction:column;animation:float 7s ease-in-out infinite}
+.float-card small{color:var(--muted)}.fc-a{top:6%;left:2%}.fc-b{bottom:16%;right:0;animation-delay:-3s}
+.pay-card{position:relative;z-index:1;max-width:380px;margin:-34px auto 0;transform:rotate(-4deg);background:linear-gradient(120deg,#191d2e,#3b2a7a 55%,var(--coral));color:#fff;border-radius:26px;padding:1.4rem 1.6rem;display:flex;flex-direction:column;gap:.4rem;box-shadow:0 30px 60px #10131f40}
+.pay-card strong{font-size:1.5rem;letter-spacing:.18em}
+.ticker{background:var(--ink);color:#fff;overflow:hidden;padding:.7rem 0}
+.ticker-track{display:flex;gap:3rem;white-space:nowrap;width:max-content;animation:marquee 26s linear infinite;font-weight:700}
+@keyframes marquee{to{transform:translateX(-50%)}}
+.section{padding:5rem 0}.page-hero{padding:3.5rem 1rem 2.5rem}
+.feature-card{background:#fff;border-radius:28px;padding:2rem;box-shadow:0 14px 36px #10131f14;height:100%}
+.feature-card .icon{font-size:2rem;color:var(--violet)}
+.tilt{transition:transform .25s ease,box-shadow .25s ease;will-change:transform}
+.dark-band{background:linear-gradient(135deg,#14172a,#2c1e63);color:#fff}
+.converter{background:#ffffff14;border:1px solid #ffffff2e;border-radius:28px;padding:2rem;backdrop-filter:blur(8px)}
+.converted{font-size:2.6rem;font-weight:850;margin:1rem 0 0}
+.plan-card{background:#fff;border-radius:28px;padding:2.2rem;box-shadow:0 14px 36px #10131f14;display:flex;flex-direction:column}
+.plan-card ul{flex:1;padding-left:1.1rem}.plan-card .price{font-size:2.4rem;font-weight:850}
+.plan-card.featured{background:linear-gradient(150deg,var(--violet),#3b2a7a);color:#fff;transform:scale(1.03)}
+.design-notes pre{background:#10131f0d;border-radius:14px;padding:1rem;overflow:auto}
+.vel-footer{background:#fff;border-top:1px solid #10131f14;padding:3rem 0 2rem;margin-top:2rem}
+.vel-footer a{color:var(--ink);font-weight:700;text-decoration:none}
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visible{opacity:1;transform:none}
+:focus-visible{outline:3px solid var(--violet);outline-offset:2px}
+@media(max-width:991px){.fc-a{left:0}.fc-b{right:0}.plan-card.featured{transform:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}

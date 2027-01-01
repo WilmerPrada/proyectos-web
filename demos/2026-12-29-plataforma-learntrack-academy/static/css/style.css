@@ -1,0 +1,31 @@
+/* LearnTrack Academy — indigo/violet identity with an amber accent. */
+:root {
+  --lt-indigo: #312e81;
+  --lt-violet: #6d28d9;
+  --lt-amber: #f59e0b;
+  --lt-ink: #1e1b4b;
+  --lt-soft: #eef2ff;
+}
+body { background: #f6f7fb; color: var(--lt-ink); min-height: 100vh; display: flex; flex-direction: column; }
+.lt-nav { background: linear-gradient(90deg, var(--lt-indigo), var(--lt-violet)); box-shadow: 0 2px 12px rgba(49,46,129,.35); }
+.lt-accent { color: var(--lt-amber); }
+.lt-hero {
+  background: linear-gradient(120deg, var(--lt-indigo), var(--lt-violet) 65%, #9333ea);
+  color: #fff; border-radius: 1rem; padding: 2rem;
+}
+.lt-hero .lead { color: #e0e7ff; }
+.lt-stat { border: 0; border-radius: 1rem; box-shadow: 0 4px 16px rgba(30,27,75,.08); }
+.lt-stat .display-6 { color: var(--lt-violet); font-weight: 700; }
+.lt-card { border: 0; border-radius: 1rem; box-shadow: 0 4px 16px rgba(30,27,75,.08); }
+.lt-btn { background: var(--lt-violet); border-color: var(--lt-violet); color: #fff; }
+.lt-btn:hover, .lt-btn:focus { background: var(--lt-indigo); border-color: var(--lt-indigo); color: #fff; }
+.lt-badge-confirmed { background: #16a34a; }
+.lt-badge-waitlisted { background: var(--lt-amber); color: #451a03; }
+.lt-badge-completed { background: #64748b; }
+.progress { height: .55rem; background: var(--lt-soft); }
+.progress-bar { background: linear-gradient(90deg, var(--lt-violet), var(--lt-amber)); }
+.table thead th { background: var(--lt-soft); color: var(--lt-indigo); }
+.lt-footer { background: var(--lt-indigo); color: #c7d2fe; font-size: .9rem; }
+a { color: var(--lt-violet); }
+:focus-visible { outline: 3px solid var(--lt-amber); outline-offset: 2px; }
+@media (max-width: 576px) { .lt-hero { padding: 1.25rem; } }

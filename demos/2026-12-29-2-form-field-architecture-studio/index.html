@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Form &amp; Field Architecture Studio — Homes, Workplaces &amp; Public Buildings</title>
+  <meta name="description" content="Form & Field is a fictional architecture studio designing homes, workplaces and public buildings shaped by light, shade and landscape. A Python Flask practice project by Wilmer Prada.">
+  <meta name="keywords" content="Python, Flask, Bootstrap 5, architecture portfolio, web design, Wilmer Prada">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏛️</text></svg>">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="static/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-en="Skip to content" data-es="Saltar al contenido">Skip to content</a>
+  <header>
+    <nav class="navbar navbar-expand-lg site-nav" aria-label="Main navigation">
+      <div class="container">
+        <a class="navbar-brand brand" href="#">
+          <span class="brand-mark" aria-hidden="true">F<span>&amp;</span>F</span>
+          <span>Form &amp; Field<small data-en="Architecture Studio" data-es="Estudio de arquitectura">Architecture Studio</small></span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+                aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+            <li class="nav-item"><a class="nav-link active" href="#" data-en="Home" data-es="Inicio">Home</a></li>
+            <li class="nav-item"><a class="nav-link " href="#" data-en="Projects" data-es="Proyectos">Projects</a></li>
+            <li class="nav-item"><a class="nav-link " href="#" data-en="Studio" data-es="Estudio">Studio</a></li>
+            <li class="nav-item"><a class="nav-link " href="#" data-en="Services" data-es="Servicios">Services</a></li>
+            <li class="nav-item"><a class="nav-link " href="#" data-en="Contact" data-es="Contacto">Contact</a></li>
+            <li class="nav-item ms-lg-3">
+              <button id="langToggle" class="btn lang-btn" type="button" aria-label="Traducir al español">ES</button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    
+<section class="hero">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6">
+        <p class="eyebrow" data-en="Architecture · Landscape · Retrofit" data-es="Arquitectura · Paisaje · Rehabilitación">Architecture · Landscape · Retrofit</p>
+        <h1 data-en="Buildings that belong to their ground." data-es="Edificios que pertenecen a su suelo.">Buildings that belong to their ground.</h1>
+        <p class="lead" data-en="Form &amp; Field is a fictional studio designing homes, workplaces and public buildings shaped by light, shade and landscape — drawn slowly, built to last."
+           data-es="Form &amp; Field es un estudio ficticio que diseña viviendas, espacios de trabajo y edificios públicos moldeados por la luz, la sombra y el paisaje: dibujados sin prisa, construidos para durar.">
+          Form &amp; Field is a fictional studio designing homes, workplaces and public buildings shaped by light, shade and landscape — drawn slowly, built to last.</p>
+        <div class="d-flex flex-wrap gap-3 mt-4">
+          <a class="btn btn-accent btn-lg" href="#" data-en="Explore projects" data-es="Explorar proyectos">Explore projects</a>
+          <a class="btn btn-outline-light btn-lg" href="#" data-en="Start a conversation" data-es="Iniciar una conversación">Start a conversation</a>
+        </div>
+        <dl class="hero-stats">
+          <div><dt data-count="63">0</dt><dd data-en="projects drawn" data-es="proyectos dibujados">projects drawn</dd></div>
+          <div><dt data-count="36">0</dt><dd data-en="buildings completed" data-es="edificios terminados">buildings completed</dd></div>
+          <div><dt data-count="14">0</dt><dd data-en="years of practice" data-es="años de práctica">years of practice</dd></div>
+        </dl>
+      </div>
+      <div class="col-lg-6" aria-hidden="true">
+        <div class="hero-scene">
+          <span class="scene-sun"></span>
+          <span class="scene-arch arch-1"></span>
+          <span class="scene-arch arch-2"></span>
+          <span class="scene-arch arch-3"></span>
+          <span class="scene-wall"></span>
+          <span class="scene-tree tree-1"></span>
+          <span class="scene-tree tree-2"></span>
+          <span class="scene-ground"></span>
+          <span class="scene-badge badge-top" data-en="Courtyard House · 2025" data-es="Courtyard House · 2025">Courtyard House · 2025</span>
+          <span class="scene-badge badge-bottom" data-en="Limestone · Oak · Shade" data-es="Caliza · Roble · Sombra">Limestone · Oak · Shade</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow dark" data-en="Selected work" data-es="Obra seleccionada">Selected work</p>
+      <h2 data-en="Three recent projects" data-es="Tres proyectos recientes">Three recent projects</h2>
+      <p data-en="A home, a library and a market hall — different programmes, the same patience with place."
+         data-es="Una vivienda, una biblioteca y un mercado: programas distintos, la misma paciencia con el lugar.">
+        A home, a library and a market hall — different programmes, the same patience with place.</p>
+    </div>
+    <div class="row g-4">
+      
+      <div class="col-md-6 col-lg-4"><article class="card project-card h-100">
+  <div class="project-art tone-clay" aria-hidden="true">
+    <span class="art-sun"></span>
+    <span class="art-block block-a"></span>
+    <span class="art-block block-b"></span>
+    <span class="art-block block-c"></span>
+    <span class="art-ground"></span>
+  </div>
+  <div class="card-body d-flex flex-column">
+    <p class="project-meta">
+      <span data-en="Residential" data-es="Residencial">Residential</span>
+      · 2025 · Valdemar Hills
+    </p>
+    <h3 class="card-title h5"><a href="#">Courtyard House</a></h3>
+    <p class="card-text" data-en="A family home folded around a shaded limestone courtyard, with deep reveals that keep summer rooms cool without machinery." data-es="Una vivienda familiar articulada en torno a un patio de caliza en sombra, con huecos profundos que mantienen frescas las estancias en verano sin maquinaria.">A family home folded around a shaded limestone courtyard, with deep reveals that keep summer rooms cool without machinery.</p>
+    <a class="btn btn-outline-dark mt-auto align-self-start" href="#"
+       data-en="View project →" data-es="Ver proyecto →">View project →</a>
+  </div>
+</article></div>
+      
+      <div class="col-md-6 col-lg-4"><article class="card project-card h-100">
+  <div class="project-art tone-olive" aria-hidden="true">
+    <span class="art-sun"></span>
+    <span class="art-block block-a"></span>
+    <span class="art-block block-b"></span>
+    <span class="art-block block-c"></span>
+    <span class="art-ground"></span>
+  </div>
+  <div class="card-body d-flex flex-column">
+    <p class="project-meta">
+      <span data-en="Cultural" data-es="Cultural">Cultural</span>
+      · 2026 · Ribera Alta
+    </p>
+    <h3 class="card-title h5"><a href="#">Terraced Garden Library</a></h3>
+    <p class="card-text" data-en="A neighbourhood library stepping down a slope in planted terraces, so every reading room opens directly onto a garden." data-es="Una biblioteca de barrio que desciende por una ladera en terrazas ajardinadas, de modo que cada sala de lectura se abre directamente a un jardín.">A neighbourhood library stepping down a slope in planted terraces, so every reading room opens directly onto a garden.</p>
+    <a class="btn btn-outline-dark mt-auto align-self-start" href="#"
+       data-en="View project →" data-es="Ver proyecto →">View project →</a>
+  </div>
+</article></div>
+      
+      <div class="col-md-6 col-lg-4"><article class="card project-card h-100">
+  <div class="project-art tone-teal" aria-hidden="true">
+    <span class="art-sun"></span>
+    <span class="art-block block-a"></span>
+    <span class="art-block block-b"></span>
+    <span class="art-block block-c"></span>
+    <span class="art-ground"></span>
+  </div>
+  <div class="card-body d-flex flex-column">
+    <p class="project-meta">
+      <span data-en="Workplace" data-es="Laboral">Workplace</span>
+      · 2026 · Port Senda
+    </p>
+    <h3 class="card-title h5"><a href="#">Canal Market Hall</a></h3>
+    <p class="card-text" data-en="A covered market of slender timber arches beside a canal, designed for shade, cross-breezes and flexible stalls." data-es="Un mercado cubierto de esbeltos arcos de madera junto a un canal, diseñado para la sombra, la ventilación cruzada y puestos flexibles.">A covered market of slender timber arches beside a canal, designed for shade, cross-breezes and flexible stalls.</p>
+    <a class="btn btn-outline-dark mt-auto align-self-start" href="#"
+       data-en="View project →" data-es="Ver proyecto →">View project →</a>
+  </div>
+</article></div>
+      
+    </div>
+    <p class="text-center mt-4">
+      <a class="btn btn-dark btn-lg" href="#" data-en="See all 9 projects" data-es="Ver los 9 proyectos">See all 9 projects</a>
+    </p>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow dark" data-en="What we do" data-es="Qué hacemos">What we do</p>
+      <h2 data-en="From first walk to final key" data-es="Del primer paseo a la llave final">From first walk to final key</h2>
+    </div>
+    <div class="row g-4">
+      
+      <div class="col-md-4">
+        <article class="service-card h-100">
+          <p class="service-icon" aria-hidden="true">✏️</p>
+          <h3 data-en="Feasibility &amp; Brief" data-es="Viabilidad y programa">Feasibility &amp; Brief</h3>
+          <p data-en="Site studies, planning checks and a clear written brief before any drawing begins, so budget and ambition stay aligned." data-es="Estudios del lugar, comprobaciones urbanísticas y un programa escrito claro antes de dibujar, para alinear presupuesto y ambición.">Site studies, planning checks and a clear written brief before any drawing begins, so budget and ambition stay aligned.</p>
+        </article>
+      </div>
+      
+      <div class="col-md-4">
+        <article class="service-card h-100">
+          <p class="service-icon" aria-hidden="true">📐</p>
+          <h3 data-en="Architecture &amp; Interiors" data-es="Arquitectura e interiores">Architecture &amp; Interiors</h3>
+          <p data-en="Concept to construction documents for homes, workplaces and public buildings, with materials chosen for a long life." data-es="Del concepto a los documentos de obra para viviendas, espacios de trabajo y edificios públicos, con materiales duraderos.">Concept to construction documents for homes, workplaces and public buildings, with materials chosen for a long life.</p>
+        </article>
+      </div>
+      
+      <div class="col-md-4">
+        <article class="service-card h-100">
+          <p class="service-icon" aria-hidden="true">🌿</p>
+          <h3 data-en="Landscape &amp; Retrofit" data-es="Paisaje y rehabilitación">Landscape &amp; Retrofit</h3>
+          <p data-en="Gardens, courtyards and careful energy retrofits that improve old buildings instead of replacing them." data-es="Jardines, patios y rehabilitaciones energéticas cuidadosas que mejoran los edificios antiguos en lugar de sustituirlos.">Gardens, courtyards and careful energy retrofits that improve old buildings instead of replacing them.</p>
+        </article>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow dark" data-en="How we work" data-es="Cómo trabajamos">How we work</p>
+      <h2 data-en="A calm, four-step process" data-es="Un proceso tranquilo en cuatro pasos">A calm, four-step process</h2>
+    </div>
+    <ol class="process-grid">
+      
+      <li>
+        <span class="process-number">1</span>
+        <h3 data-en="Listen" data-es="Escuchar">Listen</h3>
+        <p data-en="We walk the site together and write down what the place already does well." data-es="Recorremos el lugar juntos y anotamos lo que ya funciona bien.">We walk the site together and write down what the place already does well.</p>
+      </li>
+      
+      <li>
+        <span class="process-number">2</span>
+        <h3 data-en="Sketch" data-es="Esbozar">Sketch</h3>
+        <p data-en="Loose models and drawings test light, shade and movement before detail." data-es="Maquetas y dibujos sueltos prueban luz, sombra y recorridos antes del detalle.">Loose models and drawings test light, shade and movement before detail.</p>
+      </li>
+      
+      <li>
+        <span class="process-number">3</span>
+        <h3 data-en="Refine" data-es="Afinar">Refine</h3>
+        <p data-en="Structure, materials and cost are developed together, never in isolation." data-es="Estructura, materiales y coste se desarrollan juntos, nunca por separado.">Structure, materials and cost are developed together, never in isolation.</p>
+      </li>
+      
+      <li>
+        <span class="process-number">4</span>
+        <h3 data-en="Build" data-es="Construir">Build</h3>
+        <p data-en="We stay on site with the builders so the intent survives every decision." data-es="Acompañamos la obra junto a los constructores para cuidar la intención en cada decisión.">We stay on site with the builders so the intent survives every decision.</p>
+      </li>
+      
+    </ol>
+    <div class="cta-band">
+      <h2 data-en="Have a site, a barn, or a blank page?" data-es="¿Tienes un terreno, un pajar o una página en blanco?">Have a site, a barn, or a blank page?</h2>
+      <p data-en="Tell us about it. The first conversation is always free and always honest."
+         data-es="Cuéntanoslo. La primera conversación siempre es gratuita y siempre honesta.">
+        Tell us about it. The first conversation is always free and always honest.</p>
+      <a class="btn btn-accent btn-lg" href="#" data-en="Request a consultation" data-es="Solicitar una consulta">Request a consultation</a>
+    </div>
+  </div>
+</section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-5">
+          <p class="footer-brand">Form &amp; Field</p>
+          <p data-en="A fictional architecture studio created as a Python practice project. Buildings shaped by light, shade and the ground they stand on."
+             data-es="Un estudio de arquitectura ficticio creado como proyecto de práctica en Python. Edificios moldeados por la luz, la sombra y el suelo que pisan.">
+            A fictional architecture studio created as a Python practice project. Buildings shaped by light, shade and the ground they stand on.</p>
+        </div>
+        <div class="col-md-3">
+          <h2 class="footer-title" data-en="Explore" data-es="Explorar">Explore</h2>
+          <ul class="footer-links">
+            <li><a href="#" data-en="Projects" data-es="Proyectos">Projects</a></li>
+            <li><a href="#" data-en="Studio" data-es="Estudio">Studio</a></li>
+            <li><a href="#" data-en="Services" data-es="Servicios">Services</a></li>
+            <li><a href="#" data-en="Start a project" data-es="Empezar un proyecto">Start a project</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h2 class="footer-title" data-en="Built with" data-es="Hecho con">Built with</h2>
+          <p>Python · Flask · Jinja2 · Bootstrap 5 · CSS · JavaScript</p>
+          <p data-en="Every page can be read in English or Spanish with the ES/EN button."
+             data-es="Cada página puede leerse en inglés o español con el botón ES/EN.">
+            Every page can be read in English or Spanish with the ES/EN button.</p>
+        </div>
+      </div>
+      <hr>
+      <p class="copyright">© 2027 Wilmer Prada. <span data-en="All rights reserved." data-es="Todos los derechos reservados.">All rights reserved.</span></p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="static/js/i18n.js"></script>
+  <script src="static/js/main.js"></script>
+  
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dashboard · AtlasDesk</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="static/css/styles.css" rel="stylesheet"></head><body>
+<header><nav class="navbar navbar-expand-lg navbar-dark"><div class="container">
+<a class="navbar-brand fw-bold" href="#">◆ AtlasDesk</a>
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav" aria-label="Menu"><span class="navbar-toggler-icon"></span></button>
+<div class="collapse navbar-collapse" id="nav"><ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+<li class="nav-item"><a class="nav-link" href="#" data-en="Dashboard" data-es="Panel">Dashboard</a></li>
+<li class="nav-item"><a class="nav-link" href="#" data-en="Tickets" data-es="Tickets">Tickets</a></li>
+<li class="nav-item"><a class="nav-link" href="#" data-en="Help & SLA" data-es="Ayuda y SLA">Help &amp; SLA</a></li>
+<li class="nav-item"><button id="langToggle" class="btn btn-outline-light btn-sm" type="button">ES</button></li>
+<li class="nav-item"><a class="btn btn-accent" href="#" data-en="New ticket" data-es="Nuevo ticket">New ticket</a></li>
+</ul></div></div></nav></header>
+<main class="container py-5">
+
+
+<section class="hero"><p class="kicker" data-en="SUPPORT OPERATIONS" data-es="OPERACIONES DE SOPORTE">SUPPORT OPERATIONS</p>
+<h1 data-en="Every request, tracked to resolution." data-es="Cada solicitud, seguida hasta su resolución.">Every request, tracked to resolution.</h1>
+<p class="lead" data-en="A professional help-desk platform built with Python, Flask and SQLite: priorities, SLA targets, agents and replies in one place." data-es="Plataforma profesional de soporte con Python, Flask y SQLite: prioridades, objetivos SLA, agentes y respuestas en un solo lugar.">A professional help-desk platform built with Python, Flask and SQLite: priorities, SLA targets, agents and replies in one place.</p>
+<a class="btn btn-accent btn-lg" href="#" data-en="Open a ticket" data-es="Abrir un ticket">Open a ticket</a>
+<a class="btn btn-outline-light btn-lg" href="#" data-en="View queue" data-es="Ver cola">View queue</a></section>
+<section class="row g-3 my-4">
+
+<div class="col-6 col-lg-3"><div class="stat"><strong>5</strong><span>Total tickets</span></div></div>
+<div class="col-6 col-lg-3"><div class="stat"><strong>2</strong><span>Open</span></div></div>
+<div class="col-6 col-lg-3"><div class="stat"><strong>1</strong><span>In progress</span></div></div>
+<div class="col-6 col-lg-3"><div class="stat"><strong>1</strong><span>Overdue SLA</span></div></div></section>
+<h2 data-en="Latest tickets" data-es="Tickets recientes">Latest tickets</h2>
+<div class="list-group"><a class="list-group-item ticket-row" href="#">
+<span><strong>AT-6CB6A5</strong> · Cannot reset my password<br><small>Ana López · Lucía Vidal</small></span>
+<span class="badge priority-high">High</span><span class="badge text-bg-secondary">Open</span></a><a class="list-group-item ticket-row" href="#">
+<span><strong>AT-D332E9</strong> · Invoice total looks wrong<br><small>Carlos Méndez · Diego Sanz</small></span>
+<span class="badge priority-medium">Medium</span><span class="badge text-bg-secondary">In progress</span></a><a class="list-group-item ticket-row" href="#">
+<span><strong>AT-4D4E3A</strong> · Dashboard loads slowly<br><small>Sofia Martín · Marta Ruiz</small></span>
+<span class="badge priority-critical">Critical</span><span class="badge text-bg-secondary">Open</span></a><a class="list-group-item ticket-row" href="#">
+<span><strong>AT-22A124</strong> · Add CSV export<br><small>Pablo Torres · Omar Benali</small></span>
+<span class="badge priority-low">Low</span><span class="badge text-bg-secondary">Waiting</span></a><a class="list-group-item ticket-row" href="#">
+<span><strong>AT-B69AB0</strong> · Two-factor codes delayed<br><small>Elena Gil · Marta Ruiz</small></span>
+<span class="badge priority-high">High</span><span class="badge text-bg-secondary">Resolved</span></a></div>
+</main>
+<footer class="container pb-4"><hr><p>© Wilmer Prada. All rights reserved. · <span data-en="Fictional demo data." data-es="Datos ficticios de demostración.">Fictional demo data.</span></p></footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="static/js/main.js"></script></body></html>
