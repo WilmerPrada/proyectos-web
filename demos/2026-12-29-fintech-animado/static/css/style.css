@@ -47,3 +47,16 @@ h2{font-size:clamp(1.9rem,4vw,3rem);font-weight:800;letter-spacing:-.02em}
 :focus-visible{outline:3px solid var(--violet);outline-offset:2px}
 @media(max-width:991px){.fc-a{left:0}.fc-b{right:0}.plan-card.featured{transform:none}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
+/* Inner pages: same hero style as the home page */
+.vel-nav{z-index:1030}
+.vel-nav .nav-link{font-weight:650;color:var(--ink);border-radius:999px;padding:.45rem .9rem}
+.vel-nav .nav-link:hover,.vel-nav .nav-link:focus{color:var(--violet);background:#6c4cf114}
+.vel-nav .nav-link.active{color:#fff;background:linear-gradient(90deg,var(--violet),var(--coral))}
+.page-hero{position:relative;overflow:hidden;margin-top:1.5rem;border-radius:36px;padding:4.5rem 2rem 3.5rem;background:radial-gradient(800px 420px at 85% -10%,#6c4cf133,transparent),radial-gradient(700px 400px at 0 110%,#2fd4a72e,transparent),linear-gradient(180deg,#ffffffcc,#f7f7fb)}
+.page-hero::before,.page-hero::after{content:"";position:absolute;border-radius:50%;filter:blur(2px);opacity:.55;animation:float 9s ease-in-out infinite;pointer-events:none}
+.page-hero::before{width:340px;height:340px;right:-90px;top:-120px;background:linear-gradient(135deg,var(--violet),var(--coral))}
+.page-hero::after{width:220px;height:220px;left:-70px;bottom:-110px;background:linear-gradient(135deg,var(--mint),#4cc9f1);animation-delay:-4s}
+.page-hero>*{position:relative;z-index:2}
+.page-hero h1{max-width:14ch}
+.page-hero.text-center h1{margin-inline:auto}
+@media(max-width:575px){.page-hero{border-radius:26px;padding:3rem 1.25rem 2.5rem}}

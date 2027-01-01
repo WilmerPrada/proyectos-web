@@ -46,4 +46,8 @@ if(form&&location.hostname.endsWith('github.io')){form.id='demoContact';form.add
  if(!n||em.indexOf('@')<1||m.length<10){d.className='alert alert-danger rounded-4';d.textContent='Please complete your name, a valid email and a message of at least 10 characters.';}
  else{d.className='alert alert-success rounded-4';d.textContent='Thanks, '+n+'! Your demo message was received. No real data was stored.';form.reset();}
  form.parentNode.insertBefore(d,form);});}
+
+// Mark current page in menu
+var here=location.pathname.split('/').pop()||'index.html';
+document.querySelectorAll('.vel-nav .nav-link').forEach(function(a){if(a.getAttribute('href')===here){a.classList.add('active');a.setAttribute('aria-current','page');}});
 })();
