@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book a Room — Alto Cowork</title>
+<meta name="description" content="Book a fictional meeting room with price estimate and confirmation code.">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<link href="styles.css" rel="stylesheet">
+</head>
+<body>
+<header><nav class="navbar navbar-expand-lg navbar-dark alto-nav" aria-label="Main navigation">
+<div class="container"><a class="navbar-brand fw-bold" href="index.html"><span class="brand-mark" aria-hidden="true">A</span> Alto Cowork</a>
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+<div class="collapse navbar-collapse" id="mainNav"><ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2"><li class="nav-item"><a class="nav-link" href="index.html" data-en="Home" data-es="Inicio">Home</a></li><li class="nav-item"><a class="nav-link" href="spaces.html" data-en="Spaces" data-es="Espacios">Spaces</a></li><li class="nav-item"><a class="nav-link" href="pricing.html" data-en="Pricing" data-es="Precios">Pricing</a></li><li class="nav-item"><a class="nav-link active" href="booking.html" aria-current="page" data-en="Book a room" data-es="Reservar sala">Book a room</a></li>
+<li class="nav-item ms-lg-3"><button id="langToggle" class="btn btn-lang" type="button" aria-label="Cambiar idioma / Switch language">ES</button></li></ul></div></div></nav></header>
+<main>
+<section class="page-hero"><div class="container"><p class="eyebrow" data-en="Booking" data-es="Reserva">Booking</p>
+<h1 data-en="Book a meeting room" data-es="Reserva una sala de reuniones">Book a meeting room</h1>
+<p class="lead" data-en="Choose a room, date and duration. This demo validates the form, estimates the price and issues a confirmation code — nothing is sent anywhere." data-es="Elige sala, fecha y duración. Esta demo valida el formulario, estima el precio y emite un código de confirmación: no se envía nada a ningún sitio.">Choose a room, date and duration. This demo validates the form, estimates the price and issues a confirmation code — nothing is sent anywhere.</p></div></section>
+<section class="section"><div class="container"><div class="row g-5">
+<div class="col-lg-7"><form id="bookingForm" novalidate>
+<div class="mb-3"><label class="form-label fw-bold" for="guestName" data-en="Your name" data-es="Tu nombre">Your name</label>
+<input id="guestName" class="form-control form-control-lg" required autocomplete="name"></div>
+<div class="mb-3"><label class="form-label fw-bold" for="guestEmail" data-en="Email" data-es="Correo electrónico">Email</label>
+<input id="guestEmail" class="form-control form-control-lg" type="email" required autocomplete="email"></div>
+<div class="row g-3">
+<div class="col-md-6"><label class="form-label fw-bold" for="roomSelect" data-en="Room" data-es="Sala">Room</label>
+<select id="roomSelect" class="form-select form-select-lg">
+<option value="Summit Room|18">Summit Room — €18/h</option>
+<option value="Focus Pod|9">Focus Pod — €9/h</option>
+<option value="Boardroom Alto|32">Boardroom Alto — €32/h</option>
+<option value="Workshop Loft|24">Workshop Loft — €24/h</option></select></div>
+<div class="col-md-6"><label class="form-label fw-bold" for="bookDate" data-en="Date" data-es="Fecha">Date</label>
+<input id="bookDate" class="form-control form-control-lg" type="date" required></div>
+<div class="col-md-6"><label class="form-label fw-bold" for="bookHours" data-en="Hours" data-es="Horas">Hours</label>
+<input id="bookHours" class="form-control form-control-lg" type="number" min="1" max="10" value="2" required></div>
+<div class="col-md-6"><label class="form-label fw-bold" for="bookPeople" data-en="People" data-es="Personas">People</label>
+<input id="bookPeople" class="form-control form-control-lg" type="number" min="1" max="30" value="4" required></div></div>
+<button class="btn btn-amber btn-lg mt-4" type="submit" data-en="Confirm booking" data-es="Confirmar reserva">Confirm booking</button>
+<p id="bookingError" class="text-danger fw-bold mt-3" aria-live="polite"></p>
+</form></div>
+<div class="col-lg-5"><aside class="summary-card"><h2 data-en="Your estimate" data-es="Tu estimación">Your estimate</h2>
+<p id="bookingSummary" aria-live="polite"></p>
+<div id="bookingSuccess" class="success-box d-none" aria-live="polite"></div>
+</aside></div>
+</div></div></section>
+</main>
+<footer class="alto-footer"><div class="container d-flex flex-column flex-md-row justify-content-between gap-2">
+<span>Alto Cowork — <span data-en="A fictional workspace concept." data-es="Un concepto ficticio de espacio de trabajo.">A fictional workspace concept.</span></span>
+<span>© Wilmer Prada. All rights reserved.</span></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
