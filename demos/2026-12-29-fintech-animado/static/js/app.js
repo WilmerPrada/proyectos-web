@@ -37,4 +37,13 @@ var yearly=document.getElementById("yearly");
 if(yearly){yearly.addEventListener("change",function(){
  document.querySelectorAll(".plan-price").forEach(function(el){var m=parseFloat(el.dataset.monthly);
   el.textContent=(yearly.checked?m*10/12:m).toFixed(2);});});}
+// Static demo contact form (GitHub Pages)
+var form=document.querySelector('form[method="post"]');
+if(form&&location.hostname.endsWith('github.io')){form.id='demoContact';form.addEventListener('submit',function(e){e.preventDefault();
+ var n=document.getElementById('name').value.trim(),em=document.getElementById('email').value.trim(),m=document.getElementById('message').value.trim();
+ var old=document.getElementById('demoAlert');if(old)old.remove();
+ var d=document.createElement('div');d.id='demoAlert';d.setAttribute('role','alert');
+ if(!n||em.indexOf('@')<1||m.length<10){d.className='alert alert-danger rounded-4';d.textContent='Please complete your name, a valid email and a message of at least 10 characters.';}
+ else{d.className='alert alert-success rounded-4';d.textContent='Thanks, '+n+'! Your demo message was received. No real data was stored.';form.reset();}
+ form.parentNode.insertBefore(d,form);});}
 })();
