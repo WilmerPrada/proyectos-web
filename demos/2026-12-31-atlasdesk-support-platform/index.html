@@ -1,44 +1,80 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Dashboard · AtlasDesk</title>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title data-en="Dashboard · AtlasDesk" data-es="Panel · AtlasDesk">Dashboard · AtlasDesk</title>
+<meta name="description" content="AtlasDesk — fictional support ticket platform built with Python, Flask and SQLite.">
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 <link href="static/css/styles.css" rel="stylesheet"></head><body>
-<header><nav class="navbar navbar-expand-lg navbar-dark"><div class="container">
-<a class="navbar-brand fw-bold" href="#">◆ AtlasDesk</a>
-<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav" aria-label="Menu"><span class="navbar-toggler-icon"></span></button>
-<div class="collapse navbar-collapse" id="nav"><ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
-<li class="nav-item"><a class="nav-link" href="#" data-en="Dashboard" data-es="Panel">Dashboard</a></li>
-<li class="nav-item"><a class="nav-link" href="#" data-en="Tickets" data-es="Tickets">Tickets</a></li>
-<li class="nav-item"><a class="nav-link" href="#" data-en="Help & SLA" data-es="Ayuda y SLA">Help &amp; SLA</a></li>
-<li class="nav-item"><button id="langToggle" class="btn btn-outline-light btn-sm" type="button">ES</button></li>
-<li class="nav-item"><a class="btn btn-accent" href="#" data-en="New ticket" data-es="Nuevo ticket">New ticket</a></li>
+<header><nav class="navbar navbar-expand-lg navbar-dark sticky-top"><div class="container">
+<a class="navbar-brand fw-bold" href="index.html">◆ AtlasDesk</a>
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Menu"><span class="navbar-toggler-icon"></span></button>
+<div class="collapse navbar-collapse" id="nav"><ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2"><li class="nav-item"><a class="nav-link active fw-bold" href="index.html" aria-current="page" data-en="Dashboard" data-es="Panel">Dashboard</a></li><li class="nav-item"><a class="nav-link" href="tickets.html" data-en="Tickets" data-es="Tickets">Tickets</a></li><li class="nav-item"><a class="nav-link" href="agents.html" data-en="Agents" data-es="Agentes">Agents</a></li><li class="nav-item"><a class="nav-link" href="help.html" data-en="Help & SLA" data-es="Ayuda y SLA">Help & SLA</a></li>
+<li class="nav-item"><button id="langToggle" class="btn btn-outline-light btn-sm" type="button" aria-label="Switch language">ES</button></li>
+<li class="nav-item"><a class="btn btn-accent" href="new-ticket.html" data-en="New ticket" data-es="Nuevo ticket">New ticket</a></li>
 </ul></div></div></nav></header>
-<main class="container py-5">
-
+<main class="container py-4 py-md-5">
 
 <section class="hero"><p class="kicker" data-en="SUPPORT OPERATIONS" data-es="OPERACIONES DE SOPORTE">SUPPORT OPERATIONS</p>
 <h1 data-en="Every request, tracked to resolution." data-es="Cada solicitud, seguida hasta su resolución.">Every request, tracked to resolution.</h1>
 <p class="lead" data-en="A professional help-desk platform built with Python, Flask and SQLite: priorities, SLA targets, agents and replies in one place." data-es="Plataforma profesional de soporte con Python, Flask y SQLite: prioridades, objetivos SLA, agentes y respuestas en un solo lugar.">A professional help-desk platform built with Python, Flask and SQLite: priorities, SLA targets, agents and replies in one place.</p>
-<a class="btn btn-accent btn-lg" href="#" data-en="Open a ticket" data-es="Abrir un ticket">Open a ticket</a>
-<a class="btn btn-outline-light btn-lg" href="#" data-en="View queue" data-es="Ver cola">View queue</a></section>
-<section class="row g-3 my-4">
-
-<div class="col-6 col-lg-3"><div class="stat"><strong>5</strong><span>Total tickets</span></div></div>
-<div class="col-6 col-lg-3"><div class="stat"><strong>2</strong><span>Open</span></div></div>
-<div class="col-6 col-lg-3"><div class="stat"><strong>1</strong><span>In progress</span></div></div>
-<div class="col-6 col-lg-3"><div class="stat"><strong>1</strong><span>Overdue SLA</span></div></div></section>
+<div class="d-flex flex-wrap gap-2 mt-3">
+<a class="btn btn-accent btn-lg" href="new-ticket.html" data-en="Open a ticket" data-es="Abrir un ticket">Open a ticket</a>
+<a class="btn btn-outline-light btn-lg" href="tickets.html" data-en="View queue" data-es="Ver cola">View queue</a>
+<a class="btn btn-outline-light btn-lg" href="#features" data-en="How it works" data-es="Cómo funciona">How it works</a></div></section>
+<section class="row g-3 my-4" aria-label="Ticket statistics"><div class="col-6 col-lg-3"><a class="stat d-block text-decoration-none" href="tickets.html"><strong>5</strong><span data-en="Total tickets" data-es="Tickets totales">Total tickets</span></a></div><div class="col-6 col-lg-3"><a class="stat d-block text-decoration-none" href="tickets.html?status=Open"><strong>2</strong><span data-en="Open" data-es="Abiertos">Open</span></a></div><div class="col-6 col-lg-3"><a class="stat d-block text-decoration-none" href="tickets.html?status=In%20progress"><strong>1</strong><span data-en="In progress" data-es="En curso">In progress</span></a></div><div class="col-6 col-lg-3"><a class="stat d-block text-decoration-none" href="tickets.html?priority=Critical"><strong>1</strong><span data-en="Overdue SLA" data-es="SLA vencido">Overdue SLA</span></a></div></section>
+<section id="latest"><div class="d-flex flex-wrap justify-content-between align-items-center gap-2">
 <h2 data-en="Latest tickets" data-es="Tickets recientes">Latest tickets</h2>
-<div class="list-group"><a class="list-group-item ticket-row" href="#">
-<span><strong>AT-6CB6A5</strong> · Cannot reset my password<br><small>Ana López · Lucía Vidal</small></span>
-<span class="badge priority-high">High</span><span class="badge text-bg-secondary">Open</span></a><a class="list-group-item ticket-row" href="#">
-<span><strong>AT-D332E9</strong> · Invoice total looks wrong<br><small>Carlos Méndez · Diego Sanz</small></span>
-<span class="badge priority-medium">Medium</span><span class="badge text-bg-secondary">In progress</span></a><a class="list-group-item ticket-row" href="#">
-<span><strong>AT-4D4E3A</strong> · Dashboard loads slowly<br><small>Sofia Martín · Marta Ruiz</small></span>
-<span class="badge priority-critical">Critical</span><span class="badge text-bg-secondary">Open</span></a><a class="list-group-item ticket-row" href="#">
-<span><strong>AT-22A124</strong> · Add CSV export<br><small>Pablo Torres · Omar Benali</small></span>
-<span class="badge priority-low">Low</span><span class="badge text-bg-secondary">Waiting</span></a><a class="list-group-item ticket-row" href="#">
-<span><strong>AT-B69AB0</strong> · Two-factor codes delayed<br><small>Elena Gil · Marta Ruiz</small></span>
-<span class="badge priority-high">High</span><span class="badge text-bg-secondary">Resolved</span></a></div>
+<a class="btn btn-outline-light btn-sm" href="tickets.html" data-en="View all tickets" data-es="Ver todos los tickets">View all tickets</a></div>
+<div class="list-group mt-3"><a class="list-group-item ticket-row" href="ticket-at-6cb6a5.html">
+<span class="ticket-main"><strong>AT-6CB6A5</strong> · <span data-en="Cannot reset my password" data-es="No puedo restablecer mi contraseña">Cannot reset my password</span><br>
+<small>Ana López → Lucía Vidal · <span data-en="Account" data-es="Cuenta">Account</span></small></span>
+<span class="ticket-badges"><span class="badge priority-high" data-en="High" data-es="Alta">High</span><span class="badge text-bg-secondary" data-en="Open" data-es="Abierto">Open</span></span></a><a class="list-group-item ticket-row" href="ticket-at-d332e9.html">
+<span class="ticket-main"><strong>AT-D332E9</strong> · <span data-en="Invoice total looks wrong" data-es="El total de la factura parece incorrecto">Invoice total looks wrong</span><br>
+<small>Carlos Méndez → Diego Sanz · <span data-en="Billing" data-es="Facturación">Billing</span></small></span>
+<span class="ticket-badges"><span class="badge priority-medium" data-en="Medium" data-es="Media">Medium</span><span class="badge text-bg-secondary" data-en="In progress" data-es="En curso">In progress</span></span></a><a class="list-group-item ticket-row" href="ticket-at-4d4e3a.html">
+<span class="ticket-main"><strong>AT-4D4E3A</strong> · <span data-en="Dashboard loads slowly" data-es="El panel carga muy lento">Dashboard loads slowly</span><br>
+<small>Sofia Martín → Marta Ruiz · <span data-en="Performance" data-es="Rendimiento">Performance</span></small></span>
+<span class="ticket-badges"><span class="badge priority-critical" data-en="Critical" data-es="Crítica">Critical</span><span class="badge text-bg-secondary" data-en="Open" data-es="Abierto">Open</span></span></a><a class="list-group-item ticket-row" href="ticket-at-22a124.html">
+<span class="ticket-main"><strong>AT-22A124</strong> · <span data-en="Add CSV export" data-es="Añadir exportación CSV">Add CSV export</span><br>
+<small>Pablo Torres → Omar Benali · <span data-en="Feature request" data-es="Nueva función">Feature request</span></small></span>
+<span class="ticket-badges"><span class="badge priority-low" data-en="Low" data-es="Baja">Low</span><span class="badge text-bg-secondary" data-en="Waiting" data-es="En espera">Waiting</span></span></a><a class="list-group-item ticket-row" href="ticket-at-b69ab0.html">
+<span class="ticket-main"><strong>AT-B69AB0</strong> · <span data-en="Two-factor codes delayed" data-es="Códigos de doble factor con retraso">Two-factor codes delayed</span><br>
+<small>Elena Gil → Marta Ruiz · <span data-en="Security" data-es="Seguridad">Security</span></small></span>
+<span class="ticket-badges"><span class="badge priority-high" data-en="High" data-es="Alta">High</span><span class="badge text-bg-secondary" data-en="Resolved" data-es="Resuelto">Resolved</span></span></a></div></section>
+<section id="features" class="mt-5"><h2 data-en="Built for support teams" data-es="Hecho para equipos de soporte">Built for support teams</h2>
+<div class="row g-3 mt-1"><div class="col-md-6 col-lg-3"><div class="feature-card h-100"><div class="feature-icon" aria-hidden="true">🎫</div>
+<h3 class="h5" data-en="Ticket queue" data-es="Cola de tickets">Ticket queue</h3><p data-en="Search and filter every request by status, priority or agent." data-es="Busca y filtra cada solicitud por estado, prioridad o agente.">Search and filter every request by status, priority or agent.</p>
+<a class="btn btn-outline-light btn-sm" href="tickets.html" data-en="Open the queue" data-es="Abrir la cola">Open the queue</a></div></div><div class="col-md-6 col-lg-3"><div class="feature-card h-100"><div class="feature-icon" aria-hidden="true">✍️</div>
+<h3 class="h5" data-en="Create tickets" data-es="Crear tickets">Create tickets</h3><p data-en="Validated form with a confirmation code and an SLA target by priority." data-es="Formulario validado con código de confirmación y objetivo SLA por prioridad.">Validated form with a confirmation code and an SLA target by priority.</p>
+<a class="btn btn-outline-light btn-sm" href="new-ticket.html" data-en="Open a ticket" data-es="Abrir un ticket">Open a ticket</a></div></div><div class="col-md-6 col-lg-3"><div class="feature-card h-100"><div class="feature-icon" aria-hidden="true">⏱️</div>
+<h3 class="h5" data-en="SLA tracking" data-es="Seguimiento SLA">SLA tracking</h3><p data-en="Critical 4 h · High 8 h · Medium 24 h · Low 72 h, always visible." data-es="Crítica 4 h · Alta 8 h · Media 24 h · Baja 72 h, siempre visible.">Critical 4 h · High 8 h · Medium 24 h · Low 72 h, always visible.</p>
+<a class="btn btn-outline-light btn-sm" href="help.html#sla" data-en="See SLA targets" data-es="Ver objetivos SLA">See SLA targets</a></div></div><div class="col-md-6 col-lg-3"><div class="feature-card h-100"><div class="feature-icon" aria-hidden="true">🧑‍💻</div>
+<h3 class="h5" data-en="Agents" data-es="Agentes">Agents</h3><p data-en="Each ticket has an owner who replies in a threaded conversation." data-es="Cada ticket tiene un responsable que responde en un hilo de conversación.">Each ticket has an owner who replies in a threaded conversation.</p>
+<a class="btn btn-outline-light btn-sm" href="agents.html" data-en="Meet the team" data-es="Conocer el equipo">Meet the team</a></div></div></div></section>
+<section id="workflow" class="mt-5"><h2 data-en="From report to resolution" data-es="Del reporte a la resolución">From report to resolution</h2>
+<div class="row g-3 mt-1"><div class="col-md-4"><a class="step-card d-block text-decoration-none h-100" href="new-ticket.html"><span class="step-num">1</span>
+<h3 class="h5 mt-2" data-en="Report" data-es="Reporta">Report</h3><p class="mb-0" data-en="Describe the problem in the new-ticket form." data-es="Describe el problema en el formulario de nuevo ticket.">Describe the problem in the new-ticket form.</p></a></div><div class="col-md-4"><a class="step-card d-block text-decoration-none h-100" href="agents.html"><span class="step-num">2</span>
+<h3 class="h5 mt-2" data-en="Triage" data-es="Clasifica">Triage</h3><p class="mb-0" data-en="Priority sets the SLA clock and an agent takes ownership." data-es="La prioridad fija el reloj SLA y un agente se hace responsable.">Priority sets the SLA clock and an agent takes ownership.</p></a></div><div class="col-md-4"><a class="step-card d-block text-decoration-none h-100" href="tickets.html"><span class="step-num">3</span>
+<h3 class="h5 mt-2" data-en="Resolve" data-es="Resuelve">Resolve</h3><p class="mb-0" data-en="Replies stay in the ticket thread until it is resolved." data-es="Las respuestas quedan en el hilo hasta resolverlo.">Replies stay in the ticket thread until it is resolved.</p></a></div></div></section>
+<section class="cta-band mt-5"><h2 data-en="Need help with something?" data-es="¿Necesitas ayuda con algo?">Need help with something?</h2>
+<p data-en="Open a ticket and an agent will pick it up within its SLA target." data-es="Abre un ticket y un agente lo tomará dentro de su objetivo SLA.">Open a ticket and an agent will pick it up within its SLA target.</p>
+<div class="d-flex flex-wrap gap-2"><a class="btn btn-accent" href="new-ticket.html" data-en="New ticket" data-es="Nuevo ticket">New ticket</a>
+<a class="btn btn-outline-light" href="help.html" data-en="Read help & SLA" data-es="Leer ayuda y SLA">Read help &amp; SLA</a></div></section>
+
 </main>
-<footer class="container pb-4"><hr><p>© Wilmer Prada. All rights reserved. · <span data-en="Fictional demo data." data-es="Datos ficticios de demostración.">Fictional demo data.</span></p></footer>
+<footer class="container pb-4 mt-5"><hr>
+<div class="row g-3"><div class="col-md-5"><p class="fw-bold mb-1">◆ AtlasDesk</p>
+<p data-en="Fictional demo data. Built with Python, Flask and SQLite." data-es="Datos ficticios de demostración. Hecho con Python, Flask y SQLite.">Fictional demo data. Built with Python, Flask and SQLite.</p></div>
+<div class="col-6 col-md-2"><p class="fw-bold" data-en="Explore" data-es="Explorar">Explore</p><ul class="list-unstyled footer-links">
+<li><a href="index.html" data-en="Dashboard" data-es="Panel">Dashboard</a></li>
+<li><a href="tickets.html">Tickets</a></li>
+<li><a href="agents.html" data-en="Agents" data-es="Agentes">Agents</a></li></ul></div>
+<div class="col-6 col-md-2"><p class="fw-bold" data-en="Support" data-es="Soporte">Support</p><ul class="list-unstyled footer-links">
+<li><a href="new-ticket.html" data-en="New ticket" data-es="Nuevo ticket">New ticket</a></li>
+<li><a href="help.html" data-en="Help & SLA" data-es="Ayuda y SLA">Help &amp; SLA</a></li>
+<li><a href="help.html#faq">FAQ</a></li></ul></div>
+<div class="col-md-3"><p class="fw-bold" data-en="Project" data-es="Proyecto">Project</p><ul class="list-unstyled footer-links">
+<li><a href="https://github.com/WilmerPrada/proyectos-python/tree/main/2026-12-31-atlasdesk-support-platform" target="_blank" rel="noopener" data-en="View code on GitHub" data-es="Ver código en GitHub">View code on GitHub</a></li>
+<li><a href="https://wilmerprada.github.io/" target="_blank" rel="noopener" data-en="Back to portfolio" data-es="Volver al portafolio">Back to portfolio</a></li></ul></div></div>
+<p class="mt-3">© Wilmer Prada. All rights reserved.</p></footer>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <script src="static/js/main.js"></script></body></html>

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title data-en="Tickets · AtlasDesk" data-es="Tickets · AtlasDesk">Tickets · AtlasDesk</title>
+<meta name="description" content="AtlasDesk — fictional support ticket platform built with Python, Flask and SQLite.">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="static/css/styles.css" rel="stylesheet"></head><body>
+<header><nav class="navbar navbar-expand-lg navbar-dark sticky-top"><div class="container">
+<a class="navbar-brand fw-bold" href="index.html">◆ AtlasDesk</a>
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Menu"><span class="navbar-toggler-icon"></span></button>
+<div class="collapse navbar-collapse" id="nav"><ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2"><li class="nav-item"><a class="nav-link" href="index.html" data-en="Dashboard" data-es="Panel">Dashboard</a></li><li class="nav-item"><a class="nav-link active fw-bold" href="tickets.html" aria-current="page" data-en="Tickets" data-es="Tickets">Tickets</a></li><li class="nav-item"><a class="nav-link" href="agents.html" data-en="Agents" data-es="Agentes">Agents</a></li><li class="nav-item"><a class="nav-link" href="help.html" data-en="Help & SLA" data-es="Ayuda y SLA">Help & SLA</a></li>
+<li class="nav-item"><button id="langToggle" class="btn btn-outline-light btn-sm" type="button" aria-label="Switch language">ES</button></li>
+<li class="nav-item"><a class="btn btn-accent" href="new-ticket.html" data-en="New ticket" data-es="Nuevo ticket">New ticket</a></li>
+</ul></div></div></nav></header>
+<main class="container py-4 py-md-5">
+
+<p class="kicker" data-en="TICKET QUEUE" data-es="COLA DE TICKETS">TICKET QUEUE</p>
+<h1 data-en="All tickets" data-es="Todos los tickets">All tickets</h1>
+<p class="lead" data-en="Search the queue or filter by status, priority and agent. Select a ticket to see its thread." data-es="Busca en la cola o filtra por estado, prioridad y agente. Selecciona un ticket para ver su hilo.">Search the queue or filter by status, priority and agent. Select a ticket to see its thread.</p>
+<form id="ticketFilters" class="row g-2 my-4" role="search">
+<div class="col-md-5"><label class="visually-hidden" for="q">Search</label>
+<input class="form-control" id="q" name="q" type="search" placeholder="Search code, subject or requester" data-ph-en="Search code, subject or requester" data-ph-es="Busca código, asunto o solicitante"></div>
+<div class="col-6 col-md-2"><label class="visually-hidden" for="statusFilter">Status</label>
+<select class="form-select" id="statusFilter"><option value="" data-en="All statuses" data-es="Todos los estados">All statuses</option>
+<option value="Open" data-en="Open" data-es="Abierto">Open</option><option value="In progress" data-en="In progress" data-es="En curso">In progress</option>
+<option value="Waiting" data-en="Waiting" data-es="En espera">Waiting</option><option value="Resolved" data-en="Resolved" data-es="Resuelto">Resolved</option></select></div>
+<div class="col-6 col-md-2"><label class="visually-hidden" for="priorityFilter">Priority</label>
+<select class="form-select" id="priorityFilter"><option value="" data-en="All priorities" data-es="Todas las prioridades">All priorities</option>
+<option value="Critical" data-en="Critical" data-es="Crítica">Critical</option><option value="High" data-en="High" data-es="Alta">High</option>
+<option value="Medium" data-en="Medium" data-es="Media">Medium</option><option value="Low" data-en="Low" data-es="Baja">Low</option></select></div>
+<div class="col-md-3"><label class="visually-hidden" for="agentFilter">Agent</label>
+<select class="form-select" id="agentFilter"><option value="" data-en="All agents" data-es="Todos los agentes">All agents</option><option value="Lucía Vidal">Lucía Vidal</option><option value="Diego Sanz">Diego Sanz</option><option value="Marta Ruiz">Marta Ruiz</option><option value="Omar Benali">Omar Benali</option></select></div>
+</form>
+<p id="ticketCount" class="text-muted-custom" aria-live="polite"></p>
+<div class="list-group" id="ticketList"><a class="list-group-item ticket-row ticket-item" href="ticket-at-6cb6a5.html" data-status="Open" data-priority="High" data-agent="Lucía Vidal" data-search="at-6cb6a5 cannot reset my password no puedo restablecer mi contraseña ana lópez lucía vidal">
+<span class="ticket-main"><strong>AT-6CB6A5</strong> · <span data-en="Cannot reset my password" data-es="No puedo restablecer mi contraseña">Cannot reset my password</span><br>
+<small>Ana López → Lucía Vidal · <span data-en="Account" data-es="Cuenta">Account</span> · SLA 2026-12-31 17:12</small></span>
+<span class="ticket-badges"><span class="badge priority-high" data-en="High" data-es="Alta">High</span><span class="badge text-bg-secondary" data-en="Open" data-es="Abierto">Open</span></span></a><a class="list-group-item ticket-row ticket-item" href="ticket-at-d332e9.html" data-status="In progress" data-priority="Medium" data-agent="Diego Sanz" data-search="at-d332e9 invoice total looks wrong el total de la factura parece incorrecto carlos méndez diego sanz">
+<span class="ticket-main"><strong>AT-D332E9</strong> · <span data-en="Invoice total looks wrong" data-es="El total de la factura parece incorrecto">Invoice total looks wrong</span><br>
+<small>Carlos Méndez → Diego Sanz · <span data-en="Billing" data-es="Facturación">Billing</span> · SLA 2026-12-31 16:40</small></span>
+<span class="ticket-badges"><span class="badge priority-medium" data-en="Medium" data-es="Media">Medium</span><span class="badge text-bg-secondary" data-en="In progress" data-es="En curso">In progress</span></span></a><a class="list-group-item ticket-row ticket-item" href="ticket-at-4d4e3a.html" data-status="Open" data-priority="Critical" data-agent="Marta Ruiz" data-search="at-4d4e3a dashboard loads slowly el panel carga muy lento sofia martín marta ruiz">
+<span class="ticket-main"><strong>AT-4D4E3A</strong> · <span data-en="Dashboard loads slowly" data-es="El panel carga muy lento">Dashboard loads slowly</span><br>
+<small>Sofia Martín → Marta Ruiz · <span data-en="Performance" data-es="Rendimiento">Performance</span> · SLA 2026-12-29 12:05</small></span>
+<span class="ticket-badges"><span class="badge priority-critical" data-en="Critical" data-es="Crítica">Critical</span><span class="badge text-bg-secondary" data-en="Open" data-es="Abierto">Open</span></span></a><a class="list-group-item ticket-row ticket-item" href="ticket-at-22a124.html" data-status="Waiting" data-priority="Low" data-agent="Omar Benali" data-search="at-22a124 add csv export añadir exportación csv pablo torres omar benali">
+<span class="ticket-main"><strong>AT-22A124</strong> · <span data-en="Add CSV export" data-es="Añadir exportación CSV">Add CSV export</span><br>
+<small>Pablo Torres → Omar Benali · <span data-en="Feature request" data-es="Nueva función">Feature request</span> · SLA 2026-12-31 11:30</small></span>
+<span class="ticket-badges"><span class="badge priority-low" data-en="Low" data-es="Baja">Low</span><span class="badge text-bg-secondary" data-en="Waiting" data-es="En espera">Waiting</span></span></a><a class="list-group-item ticket-row ticket-item" href="ticket-at-b69ab0.html" data-status="Resolved" data-priority="High" data-agent="Marta Ruiz" data-search="at-b69ab0 two-factor codes delayed códigos de doble factor con retraso elena gil marta ruiz">
+<span class="ticket-main"><strong>AT-B69AB0</strong> · <span data-en="Two-factor codes delayed" data-es="Códigos de doble factor con retraso">Two-factor codes delayed</span><br>
+<small>Elena Gil → Marta Ruiz · <span data-en="Security" data-es="Seguridad">Security</span> · SLA 2026-12-27 18:18</small></span>
+<span class="ticket-badges"><span class="badge priority-high" data-en="High" data-es="Alta">High</span><span class="badge text-bg-secondary" data-en="Resolved" data-es="Resuelto">Resolved</span></span></a></div>
+<div class="empty mt-3 d-none" id="noResults"><p class="mb-2" data-en="No tickets match those filters." data-es="Ningún ticket coincide con esos filtros.">No tickets match those filters.</p>
+<button class="btn btn-outline-light btn-sm" type="button" id="clearFilters" data-en="Clear filters" data-es="Limpiar filtros">Clear filters</button></div>
+<div class="d-flex flex-wrap gap-2 mt-4">
+<a class="btn btn-accent" href="new-ticket.html" data-en="New ticket" data-es="Nuevo ticket">New ticket</a>
+<a class="btn btn-outline-light" href="index.html" data-en="Back to dashboard" data-es="Volver al panel">Back to dashboard</a></div>
+
+</main>
+<footer class="container pb-4 mt-5"><hr>
+<div class="row g-3"><div class="col-md-5"><p class="fw-bold mb-1">◆ AtlasDesk</p>
+<p data-en="Fictional demo data. Built with Python, Flask and SQLite." data-es="Datos ficticios de demostración. Hecho con Python, Flask y SQLite.">Fictional demo data. Built with Python, Flask and SQLite.</p></div>
+<div class="col-6 col-md-2"><p class="fw-bold" data-en="Explore" data-es="Explorar">Explore</p><ul class="list-unstyled footer-links">
+<li><a href="index.html" data-en="Dashboard" data-es="Panel">Dashboard</a></li>
+<li><a href="tickets.html">Tickets</a></li>
+<li><a href="agents.html" data-en="Agents" data-es="Agentes">Agents</a></li></ul></div>
+<div class="col-6 col-md-2"><p class="fw-bold" data-en="Support" data-es="Soporte">Support</p><ul class="list-unstyled footer-links">
+<li><a href="new-ticket.html" data-en="New ticket" data-es="Nuevo ticket">New ticket</a></li>
+<li><a href="help.html" data-en="Help & SLA" data-es="Ayuda y SLA">Help &amp; SLA</a></li>
+<li><a href="help.html#faq">FAQ</a></li></ul></div>
+<div class="col-md-3"><p class="fw-bold" data-en="Project" data-es="Proyecto">Project</p><ul class="list-unstyled footer-links">
+<li><a href="https://github.com/WilmerPrada/proyectos-python/tree/main/2026-12-31-atlasdesk-support-platform" target="_blank" rel="noopener" data-en="View code on GitHub" data-es="Ver código en GitHub">View code on GitHub</a></li>
+<li><a href="https://wilmerprada.github.io/" target="_blank" rel="noopener" data-en="Back to portfolio" data-es="Volver al portafolio">Back to portfolio</a></li></ul></div></div>
+<p class="mt-3">© Wilmer Prada. All rights reserved.</p></footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="static/js/main.js"></script></body></html>
